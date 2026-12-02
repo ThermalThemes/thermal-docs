@@ -84,5 +84,5 @@ In **Theme settings > Social media**, paste the full address of each account you
 ## Good to know
 
 - **Each section's layout choice is usually on a block inside it.** Mammoth's own sections call this the **Arrangement** or **Composition**. For example, to change a Product rail from Lead to Grid, click the **Products** block inside the section, not the section itself.
-- **Mammoth's own sections take their colours from one setting.** You do not pick a colour scheme for each one. **Theme settings > Ground and type > Ground** decides it for the whole store. See [Colour and grounds](../customizing/colour).
+- **Mammoth's own sections take their colours from one setting.** You do not have to pick a colour scheme for each one: **Theme settings > Ground and type > Ground** decides it for the whole store, and a section's own **Color scheme** overrides it. See [Colour and grounds](../customizing/colour).
 - **Duplicate the theme before large changes.** In **Online Store > Themes**, use **Duplicate** from the menu beside the theme. You then have a copy to go back to.

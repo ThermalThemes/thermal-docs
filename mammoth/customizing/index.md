@@ -28,7 +28,6 @@ Theme settings apply to the whole store. Open the theme editor and click **Theme
 - **Heading font**. Headlines, statements and section titles.
 - **Body font**. Running text, buttons and form fields.
 - **Accent font**. Subheadings and small labels. In Mammoth this is also the font of the label under each product and of every figure, so a monospace font suits it.
-<!-- to confirm: the editor's help text for Accent font reads "Subheadings, labels and buttons", but Mammoth sets buttons in the Body font (src/css/tokens/plinth.css, --button-font-family). The docs follow what the theme does; align the setting's help text or this line. -->
 - **Text size**. **Compact**, **Standard** (default) or **Large**. Scales text across the store.
 
 See [Typography](./typography).
@@ -42,7 +41,6 @@ See [Typography](./typography).
 
 - **Cart type**. **Drawer** (default) or **Page**. See [Cart](../sections/cart).
 - **Empty cart link**. Where the button in an empty cart leads. Your full catalogue is used when this is empty.
-<!-- to confirm: on origin/main (2026-11-24) the cart drawer follows this setting; the cart page (scaffold, being rebuilt) always links to the full catalogue. Re-check when the cart page lands. -->
 
 ## Social media
 
@@ -67,10 +65,15 @@ See [Colour and grounds](./colour) and [Typography](./typography).
 
 - **Shelf rule**. **Hairline** (default) or **Firm**. The line every product stands on.
 - **Label style**. **Mono capitals** (default), **Mono sentence case** or **Body font**. The caption under each product. Mono styles use the accent font.
-
-<!-- to confirm: "Shelf label" (Name and price | Name only | Hidden) exists on origin/main and is removed in the working tree. Add or leave out to match what ships. -->
+- **Carry objects between pages**. On by default. When a shopper opens a product, the object they pressed travels to its place on the product page. Browsers without page transitions, and shoppers who ask for less motion, see the page load as usual.
+- **Stand collections in the menu**. In a mega menu, a third-level link to a collection with an image stands that image on a shelf above its name.
 
 See [The Shelf and product imagery](../shelf/).
+
+## Buying
+
+- **Quick add on product cards**. On by default. Adds the product straight to the cart from a collection or search. A product with a choice to make (a size, or an option without swatches) shows **Choose** instead and opens its page.
+- **Buy bar on the product page**. On by default. Once the page's Add to cart has scrolled out of view, a bar with the name, price and Add to cart stands at the foot of the screen.
 
 ## Settings that are not in the theme
 

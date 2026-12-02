@@ -26,7 +26,7 @@ features:
     link: /firehole/
     linkText: Read the docs
   - title: Mammoth
-    details: Every product stands on one line. Cut-out product images stand on the Shelf with a gallery label beneath; large type and a single accent do the rest. Three presets, 33 sections, filtering, cart drawer, five languages.
+    details: Every product stands on one line. Cut-out product images stand on the Shelf with a gallery label beneath; large type and a single accent do the rest. One preset, 35 sections, filtering, cart drawer, five languages.
     link: /mammoth/
     linkText: Read the docs
 ---

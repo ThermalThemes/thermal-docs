@@ -25,7 +25,7 @@ Each scheme holds eight colours: **background**, **text**, **button** and **butt
 
 ## Grounds
 
-A "ground" is the background a section sits on. Mammoth's own sections do not have a colour scheme setting each. Instead, **Theme settings > Ground and type > Ground** chooses for all of them at once, so the page keeps a deliberate rhythm.
+A "ground" is the background a section sits on. **Theme settings > Ground and type > Ground** chooses it for all of Mammoth's own sections at once, so the page keeps a deliberate rhythm. Each of these sections also has a **Color scheme**: left on its default, the section follows Ground; pick another scheme and the section keeps it whatever the Ground is.
 
 | Section | Split | Dark | Light |
 | --- | --- | --- | --- |

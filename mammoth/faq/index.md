@@ -41,9 +41,9 @@ Mammoth does not include an image zoom. Upload large, sharp images, and use the 
 
 The accent is set in each of the seven colour schemes, and Scheme 7 uses it as a background. Change them together. Step-by-step instructions are in [Changing the accent](../customizing/colour#changing-the-accent).
 
-### Why can't I choose a colour scheme on the Hero or Product rail?
+### Why does the Hero or Product rail change colour when I change Ground?
 
-Mammoth's own sections take their colours from one setting, **Theme settings > Ground and type > Ground**, so the page keeps a consistent rhythm of light and dark. The standard sections, such as Rich text and Multi-column, each have their own **Color scheme** option.
+Mammoth's own sections follow one setting, **Theme settings > Ground and type > Ground**, so the page keeps a consistent rhythm of light and dark. To fix one section's colours, pick a **Color scheme** on it other than its default.
 
 ### I switched Ground to Dark but parts of the page are still light.
 
@@ -103,7 +103,7 @@ Yes. Set **Theme settings > Cart > Cart type** to **Page**.
 
 ### Does Mammoth have quick view or quick add?
 
-There is no quick view, and product cards on collection pages have no add button. In the Hero, Numbers, Annotated product and Shop the set sections, and in the Complementary products block on the product page, customers can add a product to the cart directly. On Shelf labels with colour swatches, customers can change colour in place.
+There is no quick view. Product cards have an **Add** button, on by default: **Theme settings > Buying > Quick add on product cards**. A product with a choice to make, such as a size, shows **Choose** instead and opens its page. Customers can also add products directly in the Hero, Numbers, Annotated product and Shop the set sections, and in the Complementary products block on the product page. On Shelf labels with colour swatches, customers can change colour in place.
 
 ### Does Mammoth support subscriptions, pickup and gift cards?
 

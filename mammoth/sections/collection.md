@@ -35,8 +35,6 @@ The product grid, with the filter, the product count and the sort control above 
 
 Each product is shown as a card on the Shelf: the image, then the name, variant, optional spec line and price. See [The Shelf and product imagery](../shelf/).
 
-<!-- to confirm: snippets/product-card.liquid is listed as scaffold in the theme's CLAUDE.md, though the file on origin/main already draws the Shelf card. Re-check card details (badges on cards are not rendered today) when final. -->
-
 ### Filtering
 
 Filters are created in the Shopify **Search & Discovery** app, not in the theme. Install it from the Shopify App Store, open **Filters**, and add the filters you want: availability, price, product type, vendor, product options such as colour and size, and metafields.

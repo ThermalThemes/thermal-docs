@@ -262,7 +262,7 @@ A video, uploaded to Shopify or linked from YouTube or Vimeo.
   - **Bleed**: the frame runs edge to edge, with the text after it.
   - **Split**: the video beside the heading and text.
 - **Video**. An uploaded video. Plays muted and on a loop while it is on screen. Visitors who ask for reduced motion press Play instead. Used before the link below when both are set.
-- **YouTube or Vimeo link**. Nothing loads from the video service until a visitor presses Play, so add a poster image.
+- **YouTube or Vimeo link**. A new section starts with a sample video: replace it with your own. Nothing loads from the video service until a visitor presses Play, so add a poster image.
 - **Poster image**. Shown before the video plays. Leave empty to use an uploaded video's first frame. 2,950px wide or more is recommended.
 - **Caption**. Says what the video shows.
 - **Captions file**. Optional, for an uploaded video: the link to a WebVTT (.vtt) file from **Content > Files**. For YouTube or Vimeo, add captions on that service.
@@ -290,6 +290,8 @@ On a phone every arrangement is the photograph with the list under it.
 - **Product**. The item's first available variant is listed and added.
 - **Pin from left** and **Pin from top**. Numbers from 0 to 100: the pin's position as a percentage of the photograph. Leave empty to spread the pins evenly.
 - **Pin on the phone image**. Two numbers, from the left and from the top of the phone image, such as `40, 62`.
+
+**A set of its own for each product**: on a product page, a product can bring its own set, which replaces the items and the image there. See [Product data](../product-data/#product-sets).
 
 **Tip**: to find a pin position, estimate it first (50, 50 is the centre), then nudge the numbers while watching the preview.
 
@@ -354,3 +356,21 @@ A thin strip of short notes: materials, places, shipping notes.
 
 - **Text**. A few words.
 - **Link**. Optional.
+
+## Statement with image
+
+A large statement and a photograph standing on one line, for an About or Contact page.
+
+- **Media position**. **Start** or **End** (default).
+- **Line above the heading** and **Heading** (fixed header block).
+- **Image**. Shown whole at its own shape. Portrait works best; 1600px wide or more stays sharp.
+- **Caption**. A few words under the line the image stands on.
+
+## Questions
+
+A ruled list of questions that open to show their answers.
+
+- **Width**. **Narrow** (default) or **Page**.
+- **Keep one row open at a time**. Off by default.
+
+Add a row for each question. On a product page, a product with its own questions shows those instead. See [Product data](../product-data/#custom-faq).

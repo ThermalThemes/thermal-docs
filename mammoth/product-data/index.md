@@ -7,7 +7,7 @@ description: "The product metafields Mammoth reads: exact namespace and key, typ
 
 Mammoth works with standard Shopify product information: title, description, images, price, options, vendor and inventory. Nothing extra is required.
 
-It can also read four optional product metafields. Each adds something specific. When a metafield is empty, the theme simply leaves that part out; nothing looks broken.
+It can also read a few optional product metafields. Each adds something specific. When a metafield is empty, the theme simply leaves that part out; nothing looks broken.
 
 ## Summary
 
@@ -16,6 +16,8 @@ It can also read four optional product metafields. Each adds something specific.
 | `custom.spec` | Single line text | A muted spec line under the product name on every card | No spec line |
 | `custom.spec_rows` | JSON | Rows for the Spec table and the Annotated product | Spec table uses the rows you typed, or hides. Annotated product shows without pins and rows |
 | `custom.badge` | Single line text | Your own badge on the product page | Only Sold out or Sale badges show, when they apply |
+| `custom.set_products`, `custom.set_image`, `custom.set_pins`, `custom.set_name`, `custom.set_note` | See [Product sets](#product-sets) | The product's own set in a Shop the set section on its page | The section shows its own items, or hides when it has none |
+| `custom.faq` | List of FAQ entries | The product's own questions in a Questions section on its page | The section shows its own questions |
 | `reviews.rating` and `reviews.rating_count` | Rating and Integer | The average rating and review count on the product page | The Rating block is hidden |
 
 ## How to create a metafield
@@ -79,7 +81,26 @@ One short badge of your own, such as New, Made to order or Limited. It is shown 
 
 **When empty**: only Sold out or Sale show, and only when they apply. With no badge at all, the block takes no space.
 
-<!-- to confirm: badges render on the product page only today (blocks/_product-badges.liquid). Product cards do not render badges on origin/main 2026-11-24. Update if cards gain them. -->
+## Product sets {#product-sets}
+
+A **Shop the set** section in the product template can show a different set for each product.
+
+- `custom.set_products`: a list of products, in pin order. Needs at least two.
+- `custom.set_image`: a file, the photograph of the whole set.
+- `custom.set_pins`: a list of single line text, one position for each product in the same order, such as `42, 58` (percent from the left and from the top). Write `off` for a product that should have no pin.
+- `custom.set_name`: single line text, the set's heading.
+- `custom.set_note`: multi-line text, a sentence under the heading.
+
+**When empty**: the section shows the items chosen in the theme editor.
+
+## `custom.faq` {#custom-faq}
+
+- **Namespace and key**: `custom.faq`
+- **Type**: a list of metaobject entries, using Shopify's standard **FAQ** definition (a question and an answer)
+
+Shown by a **Questions** section on that product's page.
+
+**When empty**: the section shows the questions written in the theme editor.
 
 ## `reviews.rating` and `reviews.rating_count` {#reviews}
 

@@ -18,10 +18,10 @@ Mammoth works best with product images that have a transparent background (cut-o
 ## What you get
 
 - **One preset, Mammoth**: it sets the colours, fonts, spacing and home page arrangement you see on the Stillroom demo store. See [Presets](./presets/).
-- **33 sections you can add to your pages**, plus the header, announcement bar, search overlay, sign-off, footer, cart drawer and back to top button. See [Sections](./sections/).
-- **A product page built from blocks** you can reorder: gallery, badges, price, variant picker with swatches, quantity, buy buttons, inventory status, pickup availability, complementary products, assurances, description and collapsible rows.
+- **35 sections you can add to your pages**, plus the header, announcement bar, search overlay, sign-off, footer, cart drawer and back to top button. See [Sections](./sections/).
+- **A product page built from blocks** you can reorder: gallery, badges, price, variant picker with swatches, Second view, quantity, buy buttons, inventory status, pickup availability, complementary products, assurances, description and collapsible rows.
 - **Collection pages** with filtering, sorting, a choice of pagination, and promotional tiles inside the product grid.
-- **A cart drawer or a cart page**, with discounts shown in both and an order note in the drawer.
+- **A cart drawer or a cart page**, with discounts, an order note and express checkout buttons in both.
 - **Search** with suggestions as the customer types.
 - **Translations** in English, German, Spanish, French and Italian, and support for right-to-left languages.
 

@@ -7,8 +7,6 @@ description: "The Product information section in Mammoth: the gallery and every 
 
 The product page is built from two sections: **Product information** and **Product recommendations**. You can add other sections under them, such as a [Spec table](./signature#spec-table), an [Annotated product](./signature#annotated-product) or an [Accordion](./standard#accordion).
 
-<!-- to confirm: sections/main-product.liquid is marked SCAFFOLD in the theme source and is being rebuilt. The block list and options below are read from the schema on 2026-11-24 (origin/main). Re-check layout statements (gallery column, phone row, first-screen fit) when the rebuild lands. -->
-
 ## Product information
 
 The gallery on one side and a column of blocks on the other.
@@ -24,7 +22,13 @@ The gallery is a fixed block: it cannot be removed or reordered. It shows every 
 - A photograph is shown whole, at its own shape. It is never cropped.
 - Videos play with controls. YouTube and Vimeo videos and 3D models use Shopify's own players.
 - When a customer chooses a variant that has its own image, that image moves to the first position.
+- **Layout**. **Carousel** (default) or **Grid**.
+- **Enlarge** opens a picture larger than it stands on the page.
 - On phones the gallery is one row that swipes sideways.
+
+#### Second view
+
+Two pictures of one product from the same camera can share one place in the gallery: a lamp unlit and lit, a chest closed and open. Name the second file like the first plus `-alt`, for example `chest.png` and `chest-alt.png` (`-lit` works too), and add both to the product. With **Second view** on (the default), the gallery shows them as one picture, and the **Second view** block beside the options switches between them.
 
 See [The Shelf and product imagery](../shelf/#image-sizes) for image sizes.
 
@@ -35,11 +39,10 @@ Add, remove and reorder these in the product column.
 | Block | What it shows | Options |
 | --- | --- | --- |
 | **Badges** | Sold out, or Sale when the variant has a higher compare-at price. Also your own badge from the `custom.badge` metafield | None. Sale uses the Sale colours from theme settings |
-| **Product vendor** | The product's vendor | None |
-| **Product title** | The product's title | None |
+| **Product head** | The vendor, the title and the price on one shelf. The price shows the compare-at price when on sale, and the unit price when the product is sold by measure | None |
 | **Rating** | The average rating as a figure, such as 4.6 / 5, and the number of reviews, from your review app | None. Hidden for a product without reviews |
-| **Product price** | The price, the compare-at price when on sale, and the unit price when the product is sold by measure | None |
 | **Variant picker** | The product's options | **Style**: **Buttons** (default) or **Dropdown**. Values with a swatch set in the admin show the swatch in the Buttons style |
+| **Second view** | A switch between the two pictures of a pair. Hidden for a variant without one | **Button label**: what the second picture shows, in a word, such as Light, Open or Worn |
 | **Quantity selector** | A quantity field with plus and minus buttons | None |
 | **Volume pricing** | Quantity price breaks, for stores using B2B catalogues with volume pricing | None |
 | **Buy buttons** | Add to cart, plus subscription options and the gift card recipient form where they apply | **Show dynamic checkout buttons**. On by default. Not shown on gift cards |
@@ -69,4 +72,4 @@ See [Product recommendations](./standard#product-recommendations).
 
 ## Not included
 
-Mammoth does not include image zoom, quick view, recently viewed products or a back-in-stock form. Apps from the Shopify App Store can add these through app blocks.
+Mammoth does not include quick view, recently viewed products or a back-in-stock form. Apps from the Shopify App Store can add these through app blocks.

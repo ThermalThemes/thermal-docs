@@ -188,6 +188,8 @@ The blog article page: title, summary, author and date, the article, and comment
 - **Color scheme**.
 - **Alignment**. **Start** or **Center** (default). Aligns the header. The article text always starts at the reading edge.
 
+Add an **In this story** block to stand the products an article is about beside the text. **Heading**: leave empty for "In this story". **Products**: choose them, or connect the block to an article metafield that lists products.
+
 ### Article navigation
 
 Links to the previous and next article, under an article.

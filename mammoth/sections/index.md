@@ -13,7 +13,7 @@ Sections are the building blocks of each page. In the theme editor, click **Add 
 
 **Most sections accept extra blocks.** Under the fixed blocks you can usually add **Heading**, **Subheading**, **Text**, **Button** and **Image** blocks, and blocks from apps you have installed.
 
-**Colours come from the Ground setting.** Mammoth's own sections do not have a colour scheme option. See [Colour and grounds](../customizing/colour). The standard sections each have a **Color scheme** option.
+**Colours come from the Ground setting.** Left on its default, the **Color scheme** of Mammoth's own sections follows **Ground**; pick another scheme to set one section apart. See [Colour and grounds](../customizing/colour). The standard sections use the **Color scheme** you choose.
 
 **Spacing comes from one setting.** **Theme settings > Layout > Section spacing** sets the space between all sections.
 
@@ -40,6 +40,8 @@ These are designed around the Shelf. Full details: [Mammoth sections](./signatur
 | [Press row](./signature#press-row) | Publications that have featured you |
 | [Pull quote](./signature#pull-quote) | One to three quotes |
 | [Ticker](./signature#ticker) | A thin strip of short notes |
+| [Statement with image](./signature#statement-with-image) | A large statement beside a photograph, for an About page |
+| [Questions](./signature#questions) | Common questions, or a product's own questions on its page |
 
 ## Standard sections
 

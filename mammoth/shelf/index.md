@@ -16,8 +16,6 @@ Two theme settings control it, under **Theme settings > Shelf**:
 - **Shelf rule**: **Hairline** (a 1px line) or **Firm** (a 2px line).
 - **Label style**: **Mono capitals**, **Mono sentence case** or **Body font**. The two mono styles use your **Accent font**.
 
-<!-- to confirm: origin/main also has a global "Shelf label" setting (Name and price | Name only | Hidden). The working tree removes it. Document it here only if it ships. -->
-
 ## Three ways an image is shown
 
 How a product image appears depends on the file you uploaded.
@@ -61,8 +59,6 @@ Shopify resizes images for each screen, and it never enlarges them. An image tha
 | A product standing in the Collection banner (Flood) | 740px wide |
 
 On the product page, a cut-out is enlarged to fill its space only while the file still has two image pixels for every screen pixel, and a photograph is never shown wider than the file allows at that quality. In practice, a product image **1600px or more on its longest side** stays sharp in the gallery on desktop, and 2000px gives headroom for large screens. Smaller images are not stretched; they are simply shown smaller.
-
-<!-- to confirm: product page gallery is still being finished. Limits read from blocks/_product-gallery.liquid on 2026-11-24: frames at most 42rem tall, cut-outs scaled to at most 2 file px per CSS px, photographs capped at file width / 2.3. Re-check the minimum sizes above when the product page is final. -->
 
 ### Section images
 
