@@ -29,6 +29,10 @@ features:
     details: Every product stands on one line. Cut-out product images stand on the Shelf with a gallery label beneath; large type and a single accent do the rest. One preset, 35 sections, filtering, cart drawer, five languages.
     link: /mammoth/
     linkText: Read the docs
+  - title: Punchbowl
+    details: Sells by showing how things come together. A scene that fills in as you scroll, then the list of what went in, ready to buy. Four presets for food, skincare, yarn and plants, recipe and how-to pages, filtering, cart drawer, five languages.
+    link: /punchbowl/
+    linkText: Read the docs
 ---
 
 <style>

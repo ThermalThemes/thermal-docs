@@ -39,10 +39,92 @@ export default defineConfig({
       { text: 'Firehole', link: '/firehole/' },
       whirligig.nav,
       { text: 'Mammoth', link: '/mammoth/' },
+      { text: 'Punchbowl', link: '/punchbowl/' },
       { text: 'Studio', link: 'https://thermalthemes.com' },
     ],
 
     sidebar: {
+      '/punchbowl/': [
+        {
+          text: 'Punchbowl',
+          items: [
+            { text: 'Overview', link: '/punchbowl/' },
+          ],
+        },
+        {
+          text: 'Getting started',
+          collapsed: false,
+          items: [
+            { text: 'Install and set up', link: '/punchbowl/getting-started/' },
+            { text: 'Presets', link: '/punchbowl/presets/' },
+            { text: 'Pictures', link: '/punchbowl/pictures/' },
+          ],
+        },
+        {
+          text: 'Guides',
+          collapsed: false,
+          items: [
+            { text: 'The build-up', link: '/punchbowl/build-up/' },
+            { text: 'The list', link: '/punchbowl/list/' },
+            { text: 'Recipe and how-to pages', link: '/punchbowl/recipes/' },
+            { text: 'Questions and product sets', link: '/punchbowl/questions/' },
+          ],
+        },
+        {
+          text: 'Product data',
+          collapsed: false,
+          items: [
+            { text: 'Metafields', link: '/punchbowl/product-data/' },
+          ],
+        },
+        {
+          text: 'Customizing',
+          collapsed: false,
+          items: [
+            { text: 'Theme settings', link: '/punchbowl/customizing/' },
+            { text: 'Color schemes', link: '/punchbowl/customizing/color' },
+            { text: 'Typography', link: '/punchbowl/customizing/typography' },
+            { text: 'Translations and languages', link: '/punchbowl/customizing/translations' },
+            { text: 'Performance and picture sizes', link: '/punchbowl/customizing/performance' },
+            { text: 'Accessibility', link: '/punchbowl/customizing/accessibility' },
+          ],
+        },
+        {
+          text: 'Sections',
+          collapsed: false,
+          items: [
+            { text: 'Overview', link: '/punchbowl/sections/' },
+            { text: 'Punchbowl sections', link: '/punchbowl/sections/signature' },
+            { text: 'Standard sections', link: '/punchbowl/sections/standard' },
+            { text: 'Product page', link: '/punchbowl/sections/product-page' },
+            { text: 'Collection and filtering', link: '/punchbowl/sections/collection' },
+            { text: 'Cart', link: '/punchbowl/sections/cart' },
+            { text: 'Search', link: '/punchbowl/sections/search' },
+            { text: 'Header and footer', link: '/punchbowl/sections/header-footer' },
+          ],
+        },
+        {
+          text: 'FAQ',
+          collapsed: false,
+          items: [
+            { text: 'Frequently asked', link: '/punchbowl/faq/' },
+          ],
+        },
+        {
+          text: 'Changelog',
+          collapsed: false,
+          items: [
+            { text: 'Version history', link: '/punchbowl/changelog/' },
+          ],
+        },
+        {
+          text: 'Support',
+          collapsed: false,
+          items: [
+            { text: 'Contact', link: '/punchbowl/contact/' },
+          ],
+        },
+      ],
       '/mammoth/': [
         {
           text: 'Mammoth',
