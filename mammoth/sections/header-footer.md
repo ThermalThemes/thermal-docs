@@ -1,57 +1,62 @@
 ---
-title: "Header, footer and sign-off"
-description: "The header, announcement bar, search overlay, sign-off, footer and back to top button in Mammoth."
+title: "Header and footer"
+description: "The header, announcement bar, search overlay, two kinds of footer, and back to top button in Mammoth."
 ---
 
-# Header, footer and sign-off
+# Header and footer
 
-The header and footer areas appear on every page. In the theme editor they are the **Header** group at the top of the section list and the **Footer** group at the bottom.
+The header and footer show on every page. In the theme editor they are the **Header** group at the top of the section list and the **Footer** group at the bottom. The **Overlays** group holds the cart drawer and the back to top button.
 
 ## Header
 
-The logo, the main menu, and the icons for search, account and cart.
+The logo, the main menu, and search, account and cart.
 
-- **Menu**. The menu shown. Default: Main menu.
-- **Color scheme**.
-- **Sticky behavior**.
+- **Main menu**. Default: Main menu.
+- **Sticky header**.
   - **Always** (default): the header stays at the top as the customer scrolls.
-  - **On scroll up**: it hides when scrolling down and returns when scrolling up.
-  - **Off**: it scrolls away with the page.
-- **Transparency**.
-  - **Any page that opens on a hero** (default): the header is clear over a Hero at the top of the page, in the overlay colour scheme, and becomes solid once the page scrolls.
-  - **Home page only**.
-  - **Off**.
-  - This applies on tablet and desktop. The Hero must be the page's first section.
-- **Country and language selectors**. **Country and language** (default), **Country only**, **Language only** or **None**. Each shows only when the store sells in more than one country or language.
+  - **When scrolling up**: it hides when scrolling down and returns when scrolling up.
+  - **Never**: it scrolls away with the page.
+- **Transparent header**.
+  - **On every page that starts with the hero** (default): the header is see-through over a Hero at the top of the page, and turns solid on scroll.
+  - **On the home page only**.
+  - **Never**.
+- **Country and language selectors**. **Country and language** (default), **Country only**, **Language only** or **None**. Each shows when your store sells in more than one.
+- **Color scheme**. Default: Scheme 1.
 
-### Menus and dropdowns
+**When the header is not transparent**: it needs a Hero as the first section of the page, and the Hero must be as dark or as light as the **Overlay color scheme** in theme settings. See [The header over a Hero](../customizing/color#the-header-over-a-hero).
+
+### Menus
 
 Menus are edited in the Shopify admin under **Content > Menus**.
 
-- A menu item with items nested under it opens a dropdown.
-- A menu item with two levels nested under it opens a wide panel with its links in columns.
-- On phones and small tablets, the menu, the account link and the selectors move into a drawer opened from the menu button.
+- A menu item with items under it opens a list.
+- A menu item with two levels under it opens a wide panel with its links in columns.
+- A third-level link to a collection with an image shows that image above its name, on large screens. Turn this off under **Theme settings > Product display > Show collection images in the menu**.
+- On phones and small tablets, a **Menu** button opens the menu. It also holds the account link and the country and language selectors, and uses the **Overlay color scheme**.
 
-### Menu panel
+Search, account and cart are in the header on every screen. Account shows when customer accounts are turned on in your store.
 
-Add a **Menu panel** block to the Header to place a promotion in a menu item's panel.
+### Image in the menu
 
-- **Menu item**. The exact title of a top-level item in the header menu, such as Shop. Its links become columns, and this promotion follows them.
-- **Image**, **Heading**, **Text** and **Link**.
-- **Button label**. Shown when a link is set. Defaults to "Shop now".
+Add an **Image in the menu** block to the Header to show an image and text beside a menu item's links. It shows on large screens.
 
-Type the menu item's title as it appears in the menu (capital letters do not matter). If you rename the menu item, update the block.
+- **Main menu item**. Type the item's name as it is in your main menu, such as Shop. The item must have links under it.
+- **Image**. Optional. 720 x 480px .jpg recommended.
+- **Heading**, **Text** and **Link**.
+- **Button label**. Shown when there is a link. Without a label it says Shop now.
+
+If you rename the menu item, update the block.
 
 ### Logo
 
-The logo is set under **Theme settings > Brand**. When the header is clear over a dark Hero, the **Inverse logo** is used if you added one.
+The logo is set under **Theme settings > Brand**. Where the header is dark, the **Inverse logo** is used if you added one.
 
 ## Announcement bar
 
-A thin bar above the header for short messages. Add it from **Add section** in the Header group.
+A thin bar for short messages. Add it from **Add section** in the Header group.
 
-- **Color scheme**.
 - **Autoplay**. **Off**, **Slow** (default) or **Fast**. With two or more announcements. Autoplay pauses while a visitor points at or tabs into the bar, has a pause button, and never runs for visitors who ask their device to reduce motion.
+- **Color scheme**. Default: Scheme 1.
 
 **Announcement** blocks: **Text** and **Link**.
 
@@ -59,62 +64,68 @@ A thin bar above the header for short messages. Add it from **Add section** in t
 
 See [Search](./search).
 
-## Sign-off
+## Footer with large closing
 
-Mammoth's closing section: a last large moment on the Shelf, a newsletter signup field under the line, then your footer links and legal line. It is the footer the theme installs with.
+The footer the theme installs with. At the top is one last large moment: your store's name or a short line, with a product or photo beside it. Under it are a newsletter signup, your links, your social media links, and the legal line.
 
-- **Closing**.
-  - **Word and object** (default): the store name fitted beside one object, both on the Shelf.
-  - **Moment**: one short line, large, with the object standing beside it.
-  - **Letter**: the newsletter heading large, with a closing photograph.
-- **Object height**. **Cap height**, **Raised**, **Tall** (default) or **Tallest**. Word and object only: how tall the object stands against the capital letters of the word.
-- **Footer**.
-  - **Ledger** (default): one ruled row with the store name, links and legal line.
-  - **Directory**: the links set large, in columns.
-  - **Columns**: link columns above the closing; a menu link with child links becomes a column.
-- **Menu**. Default: Footer menu. A menu link with child links becomes a column in the Columns footer; in the other footers its child links are listed in its place.
-- **Detail**.
-  - **Minimal**: the copyright.
-  - **Standard** (default): adds the policy links.
-  - **Complete**: adds country and language selectors, payment icons and Powered by Shopify.
+- **Closing layout**.
+  - **Store name and product** (default): your store's name as large as it fits, beside one product.
+  - **One short line and product**: one short line, with the product beside it.
+  - **Newsletter and image**: the newsletter heading large, with a photo.
+- **Footer layout**.
+  - **One row** (default): the store name, links and legal line in one row.
+  - **Large links in columns**.
+  - **Columns above the closing**: the links in columns at the top of the footer.
+- **Footer menu**. Default: Footer menu. With **Columns above the closing**, an item that has items under it becomes a column. In the other layouts, the items under it are listed in its place.
+- **Show newsletter signup**. On by default. **Newsletter and image** always has a signup.
+- **Show country and language selectors**. On by default. Each shows when your store sells in more than one.
+- **Show policy links**. On by default.
+- **Show payment icons**. On by default.
+- **Show Powered by Shopify**. On by default.
+- **Color scheme**. Default: Scheme 3.
 
-**Closing words and object** (fixed block)
+The copyright line always shows.
 
-- **Word**. Leave empty to use the store name.
-- **Line**. Moment only: one short line that closes the page.
-- **Newsletter heading**. Letter: set large on the Shelf. Word and object with the Columns footer: above the columns.
+**Closing** (fixed block; it shows only the settings your layout uses)
+
+- **Word**. With **Store name and product**. Without one, your store's name is shown.
+- **Line**. With **One short line and product**. One short line that closes the page.
+- **Newsletter heading**. With **Newsletter and image**, or with **Store name and product** and **Columns above the closing**.
 - **Text**. A sentence under the line or the newsletter heading.
-- **Image**. Word and object, Moment: the object, best as a cut-out on a transparent background, 1600px tall or more. Letter: a closing photograph.
-- **Product**. The object links to it; its first image is used when no image is chosen.
+- **Image**. Without one, the product's image is used. 1600 x 1600px .png recommended, with a transparent background. For **Newsletter and image**, use a photo.
+- **Product**. The image links to it.
 
-You can also add a **Sign in with Shop** block, app blocks and Custom Liquid blocks.
+You can also add **Text**, **Follow on Shop**, app and Custom Liquid blocks. Follow on Shop shows only on stores where it is set up with Shopify.
 
 **Tips**
 
-- A short store name works best for Word and object. For a long name, type a shorter **Word**, or use Moment.
+- A short store name works best with **Store name and product**. For a long name, type a shorter **Word**, or use **One short line and product**.
 - Policy links come from **Settings > Policies** in your Shopify admin. A policy with no content is not listed.
+- Social media links come from **Theme settings > Social media**.
 
 ## Footer
 
-A conventional footer, as an alternative to the Sign-off or in addition to it. Add it from **Add section** in the Footer group.
+An ordinary footer, to use in place of the Footer with large closing. Add it from **Add section** in the Footer group, and remove the other one.
 
-- **Color scheme**.
 - **Width**. **Page** (default) or **Wide**.
-- **Detail**. **Minimal**: the copyright. **Standard**: adds policy links and payment icons. **Complete** (default): adds the country and language selectors and the Powered by Shopify link.
+- **Information shown**. **Copyright only**, **Policies and payment** or **Everything** (default). Everything adds the country and language selectors and the Powered by Shopify link.
+- **Show payment icons**. On by default. Not used with **Copyright only**.
+- **Show Powered by Shopify**. On by default. Shown with **Everything**.
+- **Color scheme**. Default: Scheme 1.
 
 Blocks:
 
-- **Brand**. **Text** and **Detail**: **Minimal** shows the logo, or the store name without one; **Standard** adds the text; **Complete** (default) adds links to the social media accounts set in theme settings.
-- **Menu**. **Heading** and **Footer menu**.
+- **Brand**. **Text** and **Information shown**: **Logo**, **With text** or **With text and social media icons** (default). Without a logo, the store name is shown. Links come from **Theme settings > Social media**.
+- **Footer menu**. **Heading** and **Footer menu**.
 - **Newsletter signup**. **Heading** and **Text**.
-- **Sign in with Shop**. **Alignment**: Start or Center.
+- **Follow on Shop**. **Alignment**: **Left** or **Center**.
 - App blocks and Custom Liquid blocks.
 
 ## Back to top
 
-A button that returns the customer to the top of a long page. Add it from **Add section** in the **Overlays** group, alongside the Cart drawer.
+A button that takes the customer to the top of a long page. It shows once they have scrolled down a screen. Add it from **Add section** in the Overlays group.
 
-- **Color scheme**.
+- **Color scheme**. Default: Scheme 1.
 
 ## Cart drawer
 

@@ -138,7 +138,7 @@ export default defineConfig({
           items: [
             { text: 'Install and set up', link: '/mammoth/getting-started/' },
             { text: 'Presets', link: '/mammoth/presets/' },
-            { text: 'The Shelf and product imagery', link: '/mammoth/shelf/' },
+            { text: 'The Shelf and product images', link: '/mammoth/shelf/' },
           ],
         },
         {
@@ -146,7 +146,7 @@ export default defineConfig({
           collapsed: false,
           items: [
             { text: 'Theme settings', link: '/mammoth/customizing/' },
-            { text: 'Colour and grounds', link: '/mammoth/customizing/colour' },
+            { text: 'Color schemes', link: '/mammoth/customizing/color' },
             { text: 'Typography', link: '/mammoth/customizing/typography' },
             { text: 'Translations and languages', link: '/mammoth/customizing/translations' },
             { text: 'Performance tips', link: '/mammoth/customizing/performance' },
@@ -164,7 +164,7 @@ export default defineConfig({
             { text: 'Collection and filtering', link: '/mammoth/sections/collection' },
             { text: 'Cart', link: '/mammoth/sections/cart' },
             { text: 'Search', link: '/mammoth/sections/search' },
-            { text: 'Header, footer and sign-off', link: '/mammoth/sections/header-footer' },
+            { text: 'Header and footer', link: '/mammoth/sections/header-footer' },
           ],
         },
         {

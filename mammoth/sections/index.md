@@ -1,47 +1,51 @@
 ---
 title: "Sections"
-description: "Every section in Mammoth: what each is for and where to find its options."
+description: "Every section in Mammoth: what each is for and where to find its settings."
 ---
 
 # Sections
 
-Sections are the building blocks of each page. In the theme editor, click **Add section** to add one, drag to reorder, and click a section to see its options.
+Sections are the building blocks of each page. In the theme editor, click **Add section** to add one, drag to reorder, and click a section to see its settings.
 
-## How Mammoth's sections are organised
+## How sections work
 
-**The layout choice is on a block inside the section.** Most of Mammoth's own sections contain one fixed block that holds the main content and the layout choice, called **Arrangement** or **Composition**. For example, a Product rail contains a **Products** block; click it to choose the collection and whether the rail is a Lead, Drag or Grid arrangement. Fixed blocks cannot be removed or reordered.
+**The layout is the first setting.** Most of Mammoth's own sections start with a **Layout**. Click the section itself to find it. A setting that your layout does not use is hidden.
 
-**Most sections accept extra blocks.** Under the fixed blocks you can usually add **Heading**, **Subheading**, **Text**, **Button** and **Image** blocks, and blocks from apps you have installed.
+**The content is in the blocks inside the section.** Click the arrow beside a section to open it. For example, a Product showcase has a **Products** block where you choose the collection. Some blocks are fixed: they cannot be removed or moved.
 
-**Colours come from the Ground setting.** Left on its default, the **Color scheme** of Mammoth's own sections follows **Ground**; pick another scheme to set one section apart. See [Colour and grounds](../customizing/colour). The standard sections use the **Color scheme** you choose.
+**Most sections accept extra blocks.** You can usually add **Heading**, **Subheading**, **Text**, **Button** and **Image** blocks, and blocks from apps you have installed.
 
-**Spacing comes from one setting.** **Theme settings > Layout > Section spacing** sets the space between all sections.
+**The color is the last setting.** The **Color scheme** you pick is the one you see. See [Color schemes](../customizing/color).
+
+**The space between sections comes from one setting.** **Theme settings > Layout > Section spacing** sets it for all sections.
+
+In the list that opens with **Add section**, the sections are grouped by what they hold: images and video, text, products, collections, blog, forms and advanced.
 
 ## Mammoth's own sections
 
-These are designed around the Shelf. Full details: [Mammoth sections](./signature).
+These are designed around the line products stand on. Full details: [Mammoth sections](./signature).
 
 | Section | What it is for |
 | --- | --- |
-| [Hero](./signature#hero) | The opening of a page: a large headline with a product standing in it |
-| [Statement](./signature#statement) | Two or three large lines on the accent colour |
-| [Product rail](./signature#product-rail) | Products from one collection, standing on the Shelf |
-| [Collection mosaic](./signature#collection-mosaic) | Up to five collections as tiles |
-| [Numbers](./signature#numbers) | Large figures about a product or your store |
-| [Annotated product](./signature#annotated-product) | One product with numbered detail pins and a buy row |
-| [Up close](./signature#up-close) | Close-up images of materials and details |
-| [Tabbed collections](./signature#tabbed-collections) | Up to four collections, one shelf of products each |
-| [Journal](./signature#journal) | Articles from your blog |
+| [Hero](./signature#hero) | The top of a page: a large heading with a product beside or under it |
+| [Large text](./signature#large-text) | Two or three large lines on the accent color |
+| [Product showcase](./signature#product-showcase) | Products from one collection, standing on the line |
+| [Collection mosaic](./signature#collection-mosaic) | Collections as tiles, one of them large |
+| [Numbers](./signature#numbers) | Large numbers about a product or your store |
+| [Product with details](./signature#product-with-details) | One product with numbered pins on its details, and its add button |
+| [Close-up images](./signature#close-up-images) | Close-up photos of materials and details |
+| [Tabbed collections](./signature#tabbed-collections) | Two to four collections, four products of each |
+| [Blog post highlight](./signature#blog-post-highlight) | One main blog post and a list of others |
 | [Image banner](./signature#image-banner) | A large image with text |
 | [Before and after](./signature#before-and-after) | Two images compared with a sliding handle |
-| [Film](./signature#film) | A video |
-| [Shop the set](./signature#shop-the-set) | One photograph with pins for each product in it |
-| [Spec table](./signature#spec-table) | A table of facts about a product |
-| [Press row](./signature#press-row) | Publications that have featured you |
-| [Pull quote](./signature#pull-quote) | One to three quotes |
-| [Ticker](./signature#ticker) | A thin strip of short notes |
-| [Statement with image](./signature#statement-with-image) | A large statement beside a photograph, for an About page |
-| [Questions](./signature#questions) | Common questions, or a product's own questions on its page |
+| [Video](./signature#video) | A video |
+| [Shop the set](./signature#shop-the-set) | One photo with a pin on each product in it |
+| [Specifications](./signature#specifications) | A table of facts about a product |
+| [Press and logos](./signature#press-and-logos) | Publications that have featured you |
+| [Testimonials](./signature#testimonials) | One to three quotes |
+| [Scrolling text](./signature#scrolling-text) | A thin strip of short notes |
+| [Large text with image](./signature#large-text-with-image) | A large heading beside a photo, for an About page |
+| [FAQ](./signature#faq) | Common questions, or a product's own questions on its page |
 
 ## Standard sections
 
@@ -57,22 +61,24 @@ These belong to one kind of page.
 - [Collection and filtering](./collection): Collection banner and Collection products.
 - [Cart](./cart): the cart drawer and the cart page.
 - [Search](./search): the search overlay and the search results page.
-- [Other pages](./standard#other-pages): blog, article, page, collections list, password and page not found.
+- [Other pages](./standard#other-pages): blog, blog post, page, collections list, password and page not found.
 
 ## Header and footer areas
 
-- [Header, footer and sign-off](./header-footer): Header, Announcement bar, Search overlay, Sign-off, Footer and Back to top.
+- [Header and footer](./header-footer): Header, Announcement bar, Search overlay, Footer with large closing, Footer and Back to top.
 
 ## Shared blocks
 
 These blocks can be added to most sections.
 
-| Block | Options |
+| Block | Settings |
 | --- | --- |
-| **Heading** | **Text**; **Emphasis**: Quiet, Standard, Strong or Display |
+| **Heading** | **Text**; **Size**: **Small**, **Medium** (default), **Large** or **Extra large** |
 | **Subheading** | **Text**. A short line above a heading |
 | **Text** | **Text**, with bold, italic, links and lists |
-| **Button** | **Label** and **Link** |
-| **Image** | **Image**; **Media ratio**: Natural, Square, Portrait, Landscape or Wide; **Link** |
-| **Section header** | A fixed block at the top of many sections that holds its subheading, heading, text and button. **Alignment**: Start or Center |
-| **Custom Liquid** | **Liquid code**. For an app snippet or your own code. Available where a section lists it |
+| **Button** | **Label**, **Link** and **Style**: **Primary** (default), **Secondary** or **Link** |
+| **Image** | **Image**; **Image shape**: **Original** (default), **Square (1:1)**, **Portrait (4:5)**, **Landscape (3:2)** or **Wide (16:9)**; **Link** |
+| **Collapsible row** | **Heading** and **Text**. A heading that opens to show text |
+| **Products in this post** | **Heading** and **Products** (up to three). Made for blog posts |
+| **Follow on Shop** | **Alignment**. A button to follow your store in the Shop app. Shows only on stores where it is set up with Shopify |
+| **Custom Liquid** | **Liquid code**. For an app snippet or your own code |

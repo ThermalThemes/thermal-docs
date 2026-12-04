@@ -34,7 +34,7 @@ For a setup question, say which section or setting you are working with and what
 ## Before you contact us
 
 - The [FAQ](../faq/) answers the most common questions.
-- [The Shelf and product imagery](../shelf/) covers most image questions.
+- [The Shelf and product images](../shelf/) covers most image questions.
 - If something looks wrong after installing an app, turn the app off briefly to see whether the problem goes away. If it does, the app's developer is the right person to ask.
 - If you have edited the theme's code, check whether the problem also happens on a fresh, unedited copy of the theme.
 

@@ -5,42 +5,40 @@ description: "What the Mammoth preset sets, and how to change its look with your
 
 # Presets
 
-Mammoth comes with one preset, also called **Mammoth**. A preset is a starting point: a set of colours, fonts, spacing and a home page arrangement. It is the look of the Stillroom demo store. Every value it sets is an ordinary theme setting, so you can change any of them.
+Mammoth comes with one preset, also called **Mammoth**. A preset is a starting point: a set of colors, fonts, spacing and a home page. Every value it sets is an ordinary theme setting, so you can change any of them.
 
 ## What the preset sets
 
-| | Mammoth |
+| Theme setting | Mammoth preset |
 | --- | --- |
-| **Ground** | Split |
-| **Type pairing** | Serif |
-| **Heading font** | Source Serif 4, regular |
-| **Body font** | Geist |
-| **Accent font** | IBM Plex Mono |
-| **Section spacing** | Generous |
 | **Default color scheme** | Scheme 1 (warm off-white) |
-| **Overlay color scheme** | Scheme 3 |
-| **Accent colour** | Warm rust |
+| **Overlay color scheme** | Scheme 3 (near-black) |
+| **Accent color scheme** | Scheme 7 (warm rust) |
+| **Heading font** | Source Serif 4, regular |
+| **Body font** | Geist, regular |
+| **Accent font** | IBM Plex Mono, regular |
+| **Heading style** | Serif |
+| **Text size** | Standard |
 | **Page width** | Spacious |
-| **Shelf rule** | Hairline |
-| **Label style** | Mono capitals |
+| **Section spacing** | Generous |
+| **Line under products** | Thin |
+| **Small text style** | Accent font, capitals |
 
-### Mammoth
+### The home page
 
-Light pages with dark moments. The opening section, the figures and the sign-off sit on a near-black ground; everything else is on warm off-white. A serif headline over a clean sans body.
+Light pages with a few dark sections. The Hero, the numbers and the footer are near-black; most other sections are warm off-white. Headings are in a serif font over a clean body font.
 
-Home page: Hero, Statement, Product rail, Collection mosaic, Numbers, Annotated product, Ticker, Shop the set, Up close, Pull quote, Media with text, Tabbed collections, Journal.
+The home page starts with these sections: Hero, Large text, Product showcase, Collection mosaic, Numbers, Product with details, Image banner, Shop the set, Close-up images, Testimonials, Before and after, Image banner and Blog post highlight.
 
 ## Changing the look
 
-Everything the preset sets is a theme setting, so you keep all your content when you change it. In **Theme settings**:
+You keep all your content when you change these. In **Theme settings**:
 
-1. Under **Ground and type**, set **Ground** (Split, Dark or Light) and **Type pairing** (Serif, Grotesk or Sans).
-2. Under **Typography**, pick the **Heading font** and **Body font**.
-3. Under **Layout**, set **Section spacing** (Generous, Standard or Compact).
-4. Under **Colors**, set **Default color scheme** and **Overlay color scheme**.
+1. Under **Colors**, change the color schemes. Each section uses the **Color scheme** you pick in that section.
+2. Under **Typography**, pick the **Heading font**, **Body font** and **Accent font**.
+3. Under **Headings, color and motion**, set **Heading style** to suit the kind of heading font you picked.
+4. Under **Layout**, set **Page width** and **Section spacing**.
 
-The accent colour is part of the colour schemes. To change it, see [Colour and grounds](../customizing/colour#changing-the-accent).
+The accent color is part of every color scheme. To change it, see [Changing the accent color](../customizing/color#changing-the-accent-color).
 
-## Mixing settings
-
-The settings are independent. A Dark ground with the Serif type pairing, or a Light ground with Generous spacing, both work. The one pairing to keep is **Ground** with **Default color scheme**: with **Dark**, set the default scheme to Scheme 3; with **Light**, set it to Scheme 6.
+To make the whole store dark or light, see [Making the store darker or lighter](../customizing/color#making-the-store-darker-or-lighter).

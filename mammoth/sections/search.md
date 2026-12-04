@@ -7,9 +7,9 @@ description: "Search in Mammoth: the search overlay with suggestions, and the se
 
 ## Search overlay
 
-Clicking the search icon in the header opens a search field across the top of the page. As the customer types, suggestions appear under it, grouped:
+Clicking search in the header opens a search field across the top of the page. As the customer types, suggestions show under it, in groups:
 
-- Suggested searches
+- Suggestions (search terms)
 - Products
 - Collections
 - Pages
@@ -17,29 +17,27 @@ Clicking the search icon in the header opens a search field across the top of th
 
 Pressing Enter goes to the full results page.
 
-The overlay is the **Search overlay** section in the header area.
+The overlay is the **Search overlay** section in the **Header** group.
 
-- **Color scheme**.
+- **Color scheme**. Default: Scheme 1.
 
-If you remove the Search overlay section, the search icon goes straight to the search page instead.
+If you remove the Search overlay section, search in the header goes straight to the search page instead.
 
-What appears in suggestions, and which kinds of result are included, is managed by Shopify. The **Search & Discovery** app lets you add synonyms, boost products and hide products from search.
+What shows in suggestions is managed by Shopify. The **Search & Discovery** app lets you add synonyms, boost products and hide products from search.
 
 ## Search results page
 
-- **Color scheme**.
-
-<!-- to confirm: sections/main-search.liquid is marked SCAFFOLD and is being rebuilt. Facts below are from origin/main on 2026-11-24: search field, result count, filters and sort, 24 results a page, pagination. Layout details to re-check when final. -->
+- **Color scheme**. Default: Scheme 1.
 
 The results page has a search field, the number of results, and the results themselves, 24 to a page.
 
-- **Products** are shown as cards on the Shelf, as on collection pages.
-- **Pages and articles** are shown as titled links.
+- **Products** show as the same cards as on collection pages. **Image style**, **Show vendor** and **Show an add button on product cards** in theme settings apply here too.
+- **Articles and pages** are listed under the products.
 - **Filters and sorting** work as on collection pages, using the filters you set up for search in the Search & Discovery app.
-- When nothing matches, a line says so and the search field stays ready for another try.
+- When nothing matches, the page says so and shows a link to your catalog and up to four products.
 
 ## Tips
 
 - Add **synonyms** in Search & Discovery for words your customers use that are not in your product titles.
 - Fill in product **types**, **vendors** and **tags**. Search reads them.
-- If a product should not appear in search, hide it in Search & Discovery.
+- If a product should not show in search, hide it in Search & Discovery.

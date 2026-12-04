@@ -1,47 +1,45 @@
 ---
-title: "The Shelf and product imagery"
-description: "How Mammoth shows products on a line, what image sizes and formats to upload, how to prepare transparent PNG cut-outs, and what happens with ordinary photographs."
+title: "The Shelf and product images"
+description: "How Mammoth shows products on a line, what image sizes and formats to upload, how to prepare transparent PNG cut-outs, and what happens with ordinary photos."
 ---
 
-# The Shelf and product imagery
+# The Shelf and product images
 
 ## What the Shelf is
 
-The Shelf is a single line that runs across a section. Products stand on it. Under the line, a small label gives the product's name, its variant, and its price, the way a label sits under an object in a gallery.
+The Shelf is a line that runs across a section. Products stand on it. Under the line, a small label gives the product's name, its variant and its price, the way a label sits under an object in a gallery.
 
-You see the Shelf in the Hero, the Product rail, Tabbed collections, the Collection mosaic, Numbers, the sign-off, on collection and search pages, in the Featured collection and Product recommendations sections, and in the product page gallery. A product looks the same wherever it is listed.
+You see it in the Hero, Product showcase, Tabbed collections, Collection mosaic, Numbers, Featured collection and Product recommendations sections, on collection and search pages, on the product page, in the cart, and in the footer.
 
-Two theme settings control it, under **Theme settings > Shelf**:
+These settings change it for the whole store, under **Theme settings > Product display**:
 
-- **Shelf rule**: **Hairline** (a 1px line) or **Firm** (a 2px line).
-- **Label style**: **Mono capitals**, **Mono sentence case** or **Body font**. The two mono styles use your **Accent font**.
+- **Line under products**: **Thin** or **Thick**.
+- **Small text style**: how names, prices and other small labels look. **Accent font, capitals**, **Accent font** or **Body font**.
+- **Show vendor**: adds the vendor to the label under a product. Off by default.
+- **Image style**: how images are shown on product cards. See below.
 
 ## Three ways an image is shown
 
-How a product image appears depends on the file you uploaded.
+The sections that show a row of products have an **Image style** setting: **Product showcase** (in its **Products** block) and **Tabbed collections** (in each **Collection** block). Product cards everywhere else follow **Theme settings > Product display > Image style**: on collection pages, search results, Product recommendations and Featured collection.
 
-| Your image | How Mammoth shows it |
+| Image style | What you see |
 | --- | --- |
-| A **.png with a transparent background** (a cut-out) | The object **stands on the line**. The theme finds the lowest solid part of the object and sets it on the Shelf. |
-| A **.jpg**, or a .png with no transparency | The image **stands whole on the line at its own shape** on product cards, in the Product rail, Tabbed collections and recommendations. Elsewhere it is framed at 4:5. |
-| Any image, where a section's **Image style** is set to **Photograph** | The image **fills** a 4:5 frame, cropped at its focal point. |
+| **Cut-outs on a line** (default) | A .png with a transparent background **stands on the line**: the theme finds the lowest solid part of the product and sets it on the line. Any other image is shown whole, with its bottom edge on the line. |
+| **Whole image** | Every image is shown whole, with its bottom edge on the line. |
+| **Cropped to 4:5** | Every image fills a frame of the same size, cropped around its focal point. |
 
-You do not have to tell the theme which is which. It checks the file. A .jpg can never be a cut-out, because the format has no transparency. A .png that turns out to have a solid background is treated as framed automatically.
+You do not have to tell the theme which files are cut-outs. It checks them. A .jpg can never be a cut-out, because the format has no transparency.
 
-The Product rail and Tabbed collections have an **Image style** option (**Cutout**, **Framed** or **Photograph**) so you can choose the treatment for that section. Collection pages, search results and recommendations decide from the file.
-
-## Preparing cut-out images
-
-For the theme's signature look, upload product images as cut-outs.
+## Preparing cut-outs
 
 - **Format**: .png with a transparent background.
-- **Trim close to the object.** Leave only a few pixels of empty space around it. Large empty margins make the product look small, because the theme sizes the image, not the object inside it.
-- **Keep the base of the object level** and photograph it straight on or at a slight angle, as it would stand on a table. The lowest visible part of the object is what rests on the line.
-- **Keep the object's own shadow out of the file,** or keep it very faint. A strong shadow under the object is read as its base, and the object then seems to float above the line.
-- **Use the same camera height and angle across a collection** so products look like they belong on the same shelf.
-- **Make the first product image the cut-out.** Cards, rails and the hero use the product's first image (or the selected variant's image).
+- **Trim close to the product.** Leave only a few pixels of empty space around it. Wide empty margins make the product look small.
+- **Keep the base of the product level** and photograph it straight on or at a slight angle, as it would stand on a table. The lowest visible part of the product rests on the line.
+- **Keep the product's own shadow out of the file,** or keep it very faint. A strong shadow under the product is read as its base, and the product then seems to float above the line.
+- **Use the same camera height and angle across a collection** so products look like they belong together.
+- **Make the first product image the cut-out.** Sections and product cards use the product's first image, or the image of the variant they show.
 
-Many background removal tools export exactly this kind of file. Check the edges at full size before you upload: a rough or haloed edge shows clearly against a dark ground.
+Many background removal tools export exactly this kind of file. Check the edges at full size before you upload: a rough edge or a halo shows clearly on a dark background.
 
 ## Image sizes
 
@@ -49,57 +47,66 @@ Shopify resizes images for each screen, and it never enlarges them. An image tha
 
 ### Product images
 
-| Use | Recommended minimum |
+| Use | Recommended |
 | --- | --- |
-| Product images in general (cards, rails, product page) | 1600px on the longest side; 2000px is better |
-| A product used as the Hero object, or the sign-off object | 1600px tall |
-| A product standing in the Collection mosaic flood tile | 1600px tall |
-| A product standing in Numbers | 920px wide |
-| A product standing in the Spec table (Ledger) | 800px wide |
-| A product standing in the Collection banner (Flood) | 740px wide |
+| Product images in general (product cards and product page) | 1600px on the longest side; 2000px is better |
+| Hero, product image | 1280 x 1600px |
+| Hero, mobile image | 800 x 1000px |
+| Footer with large closing, product image | 1600 x 1600px |
+| Collection mosaic, large tile | 1280 x 1600px |
+| Collection mosaic, collection tile | 960 x 1200px |
+| Numbers, product image | 920 x 1150px |
+| Specifications, product image | 800 x 1000px |
+| Product showcase, image on the last card | 800 x 1000px |
+| Collection banner, product on the accent color | 740 x 740px |
 
-On the product page, a cut-out is enlarged to fill its space only while the file still has two image pixels for every screen pixel, and a photograph is never shown wider than the file allows at that quality. In practice, a product image **1600px or more on its longest side** stays sharp in the gallery on desktop, and 2000px gives headroom for large screens. Smaller images are not stretched; they are simply shown smaller.
+All of these look best as a .png with a transparent background.
+
+On the product page, a cut-out is enlarged to fill its space only while the file still has two image pixels for every screen pixel. A product image **1600px or more on its longest side** stays sharp, and 2000px leaves room for large screens.
 
 ### Section images
 
-| Section | Image | Recommended minimum |
+| Section | Image | Recommended |
 | --- | --- | --- |
-| Image banner | Image | 3200 x 1800px |
+| Image banner | Image | 3200 x 1800px; 3200 x 1370px for the wide image |
 | Image banner | Mobile image | 1500 x 1900px |
-| Film | Poster image | 2950px wide |
-| Before and after | First and second image | 2760px wide, both the same size |
+| Video | Cover image | 2950 x 1660px |
+| Before and after | First and second image | 2760 x 1553px, both the same size |
 | Shop the set | Image | 2400 x 1030px |
-| Shop the set | Phone image | 1000 x 1250px (4:5) |
-| Annotated product | Image | Portrait, 1800px tall |
-| Up close | Each close view | 1600px wide |
-| Collection mosaic | Collection tile image | 1200px tall |
-| Product rail | Closing card image | 1000px tall |
-| Journal | Lead image | 1000px wide |
-| In-grid tile (collection page) | Image | 2000px wide |
-| Press row | Logo | 320px wide, .png with transparency or .svg |
+| Shop the set | Mobile image | 1000 x 1250px |
+| Product with details | Image | 1440 x 1800px |
+| Close-up images | Each image | 1600 x 2000px |
+| Large text with image | Image | 1600 x 2000px |
+| Blog post highlight | Image | 1000 x 1250px |
+| Media with text, Media grid, Process steps, Spotlight | Image | 2400px wide |
+| Collection list | Image | 2000px wide |
+| Multi-column | Image | 1200px wide |
+| Promo tile (collection page) | Image | 2000 x 1250px |
+| Image in the menu (header) | Image | 720 x 480px |
+| Press and logos | Logo | 320 x 120px, .png with a transparent background or .svg |
 
 ### File format and weight
 
-- Use **.png** for cut-outs and **.jpg** for photographs.
-- You do not need to make separate small versions. Upload one large file and the theme requests the right size for each screen.
+- Use **.png** for cut-outs and **.jpg** for photos.
+- You do not need to make separate small versions. Upload one large file and the theme asks for the right size for each screen.
 - Shopify accepts images up to 5000 x 5000px and 20 MB. There is no benefit in going above about 4000px on the longest side.
 
-## What happens with ordinary photographs
+## What happens with ordinary photos
 
-Nothing breaks. A product photographed on a white, grey or lifestyle background stands whole on the line at its own shape, so a landscape picture stands lower than a portrait one, and the label hangs beneath it as usual.
+Nothing breaks. On product cards, a product photographed on a white, gray or lifestyle background is shown whole, at its own shape, with its bottom edge on the line. A landscape photo is therefore lower than a portrait one, and the label sits under it as usual.
 
-What you lose is the standing effect. The Hero, the Collection mosaic, Numbers and the sign-off are designed around an object standing on the line; with a photograph they show a framed picture instead. If most of your catalogue is photographs:
+What you lose is the effect of a product standing on the line. The Hero, Collection mosaic, Numbers and the footer are designed around a cut-out. If most of your catalog is photos:
 
-- In the Product rail and Tabbed collections, **Cutout** and **Framed** show a photograph whole. Choose **Photograph** if you want every card the same 4:5 size, cropped.
-- Consider making cut-outs for a handful of key products only: the one in your Hero, the one in your sign-off, and your best sellers.
-- Keep the background of your photographs consistent. A mix of white and off-white backgrounds is more visible in a frame.
+- Choose **Cropped to 4:5** as the **Image style** if you want every card the same size.
+- Consider making cut-outs for a few key products only: the one in your Hero, the one in your footer, and your best sellers.
+- Keep the background of your photos consistent. A mix of white and off-white backgrounds is easy to see in a row.
 
-## Variant images and colour swatches
+## Variant images and color swatches
 
-If a product has a colour option with swatches set up in the Shopify admin, the label under the product shows a row of swatch dots. Choosing a dot swaps the product image in place and updates the price. Up to six values are shown; if there are more, a count links to the product page.
+If a product has a color option with swatches set up in the Shopify admin, the label under the product shows a row of swatch dots. Choosing a dot changes the product image in place and updates the price. Up to six values are shown; if there are more, a count links to the product page.
 
-For this to look right, give each colour variant its own image, prepared the same way and at the same size as the others.
+For this to look right, give each color variant its own image, prepared the same way and at the same size as the others.
 
 ## Alt text
 
-The theme uses the alt text you set on each image in the Shopify admin. Where a product stands on the Shelf, the product's name is used. Add alt text to section images (banners, close views, scenes) when you upload them.
+The theme uses the alt text you set on your images in the Shopify admin. Where a product stands on the line, the product's name is used. Add alt text to section images (banners, close-ups, photos of sets) when you upload them.

@@ -1,79 +1,85 @@
 ---
 title: "Collection and filtering"
-description: "Collection pages in Mammoth: the Collection banner, the product grid, filtering, sorting, pagination and in-grid tiles."
+description: "Collection pages in Mammoth: the Collection banner, the products, filtering, sorting, pagination and promo tiles."
 ---
 
 # Collection and filtering
 
-A collection page is built from two sections: **Collection banner** and **Collection products**.
+When you install Mammoth, a collection page has three sections: **Collection banner**, **Collection products** and [Blog post highlight](./signature#blog-post-highlight). You can remove the last one, or replace it with others.
 
 ## Collection banner
 
-The collection's title and description at the top of the page.
+The collection's title, description and number of products at the top of the page.
 
-- **Height**. **Small** (default) or **Medium**.
+- **Layout**.
+  - **Collection image** (default): the collection's image, with its title and description under it. A collection without an image shows its name and description only.
+  - **Name and description only**.
+  - **Product on the accent color**: the accent color as the background, with one product standing on the line.
+- **Height**. **Small** (default) or **Medium**. Not used with **Name and description only**.
+- **Color scheme**. Default: Scheme 1. Not used with **Product on the accent color**, which takes the **Accent color scheme** from theme settings.
 
 **Banner** (fixed block)
 
-- **Arrangement**.
-  - **Image** (default): the collection's image beside its title and description. A collection without an image is shown as Text.
-  - **Text**: the title and description alone.
-  - **Flood**: the accent colour with one product standing on the line.
-- **Product**. Flood only. The product that stands on the line. Leave empty to use the collection's first product. A cut-out (a .png with a transparent background) at least 740px wide stands on the line; other images are framed.
+- **Product**. Used with **Product on the accent color**. Without one, the collection's first product is shown. 740 x 740px .png recommended, with a transparent background.
 
-The collection's image, title and description are set on the collection in the Shopify admin. You can remove the banner; the product grid then shows the title and description itself.
+The collection's image, title and description are set on the collection in the Shopify admin. If you remove the banner, the Collection products section shows the title and description itself.
 
 ## Collection products
 
-The product grid, with the filter, the product count and the sort control above it.
+The products, with the filters, the number of products and the sort control above them.
 
 - **Enable filtering**. On by default.
-- **Show filters beside the grid**. Off by default. On wide screens the filters stay open in a column beside the products, three to a row. On smaller screens, and when this is off, the Filters button opens them in a drawer.
+- **Show filters beside the grid**. Off by default. On large screens the filters stay open beside the products. Elsewhere, and when this is off, a **Filters** button opens them.
 - **Enable sorting**. On by default.
-- **Density**. Products per row on wide screens: **Roomy** 3, **Standard** (default) 4, **Compact** 5. Phones always show 2. Each page holds 24 products.
+- **Products per row**. **3**, **4** (default) or **5**. On large screens. Phones show 2, and 3 fit beside open filters.
+- **Products per page**. **12**, **24** (default), **36** or **48**.
 - **Pagination**. **Pages** (default) or **Load more button**.
+- **Color scheme**. Default: Scheme 1.
 
-Each product is shown as a card on the Shelf: the image, then the name, variant, optional spec line and price. See [The Shelf and product imagery](../shelf/).
+Each product card shows the image on the line, then the name, variant, optional line of facts, color swatches and price, and an add button. These settings are for the whole store, under **Theme settings**:
+
+- **Product display > Image style** and **Show vendor**.
+- **Buying > Show an add button on product cards**.
+
+See [The Shelf and product images](../shelf/) and [Theme settings](../customizing/#product-display).
 
 ### Filtering
 
-Filters are created in the Shopify **Search & Discovery** app, not in the theme. Install it from the Shopify App Store, open **Filters**, and add the filters you want: availability, price, product type, vendor, product options such as colour and size, and metafields.
-
-The Mammoth demo stores use Search & Discovery for their filters.
+Filters are created in the Shopify **Search & Discovery** app, not in the theme. Install it from the Shopify App Store, open **Filters**, and add the filters you want: availability, price, product type, vendor, product options such as color and size, and metafields.
 
 The theme shows every filter type Shopify offers:
 
-- **Lists** of values with checkboxes, including colour swatches and images where you set them up.
+- **Lists** of values with checkboxes, including color swatches and images where you set them up.
 - **Price** as a from and to range.
 - **Yes or no** filters.
 
-Active filters appear above the grid as chips that can be removed one by one, with a link to clear them all. The grid updates without reloading the page, and the product count updates with it.
+Active filters show above the products and can be removed one by one, or all at once. The products update without reloading the page, and the number of products updates with them.
 
-If no filters appear, check that the collection has products with the values you are filtering by, and that the filters are added in Search & Discovery.
+If no filters show, check that the collection has products with the values you are filtering by, and that the filters are added in Search & Discovery.
 
 ### Sorting
 
 Customers can sort by the options Shopify provides: featured, best selling, alphabetical, price and date. The collection's default sort order is set on the collection in the Shopify admin.
 
-### In-grid tiles
+### Promo tiles
 
-You can place promotional tiles among the products. In **Collection products**, click **Add block** and choose **In-grid tile**.
+You can place tiles among the products that point to something else. In **Collection products**, click **Add block** and choose **Promo tile**.
 
-- **Image**. Optional. A photograph fills the tile; without one the heading is on the accent colour. 2000px wide or more is recommended.
+- **Image**. Optional. Without one, the heading is on the accent color. 2000 x 1250px .jpg recommended.
 - **Heading**, **Text** and **Link**.
-- **Row**. **First row**, **Second row** (default), **Third row** or **Fourth row**. The row of the grid the tile sits on, on the first page only. It is two columns wide: at the start of rows 1 and 3, at the far edge of rows 2 and 4. With few products it moves up.
-- **Tile size**. **Wide** (default): one row tall. **Feature**: two rows tall on tablets and wider.
+- **Row**. **First row**, **Second row** (default), **Third row** or **Fourth row**. In rows 1 and 3 the tile starts the row; in rows 2 and 4 it ends the row. With few products it moves up.
+- **Tile size**. **Wide** (default) takes two columns. **Feature** also takes two rows on tablets and larger screens.
 
-Tiles appear on every collection that uses the template. To show a tile on one collection only, create a separate collection template for it.
+Tiles show on the first page only, and not while a filter is on. They show on every collection that uses the template. To show a tile on one collection only, create a separate collection template for it.
 
-App blocks and Custom Liquid blocks can also be added; they appear below the grid.
+You can also add app blocks and Custom Liquid blocks. They show below the products.
 
 ## Tips
 
-- **Large catalogues**: use **Compact** density and turn on **Show filters beside the grid**.
-- **Small catalogues**: use **Roomy** density, and consider turning filtering off if a collection has only a handful of products.
+- **Large catalogs**: set **Products per row** to 5 and turn on **Show filters beside the grid**.
+- **Small catalogs**: set **Products per row** to 3, and consider turning filtering off if a collection has only a handful of products.
 - **Order**: set a collection to manual sorting in the admin to control which products come first.
 
 ## Not included
 
-Mammoth does not include infinite scroll or quick view. **Load more button** adds the next 24 products without leaving the page.
+Mammoth does not include infinite scroll or quick view. **Load more button** adds the next page of products without leaving the page.
