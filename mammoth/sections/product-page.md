@@ -42,7 +42,7 @@ Add, remove and reorder these in the product column.
 | **Product head** | The vendor, the title and the price on one shelf. The price shows the compare-at price when on sale, and the unit price when the product is sold by measure | None |
 | **Rating** | The average rating as a figure, such as 4.6 / 5, and the number of reviews, from your review app | None. Hidden for a product without reviews |
 | **Variant picker** | The product's options | **Style**: **Buttons** (default) or **Dropdown**. Values with a swatch set in the admin show the swatch in the Buttons style |
-| **Second view** | A switch between the two pictures of a pair. Hidden for a variant without one | **Button label**: what the second picture shows, in a word, such as Light, Open or Worn |
+| **Second view** | A switch between the two pictures of a pair. Hidden for a variant without one | **Button label**: what the second picture shows, in a word, such as Open, Worn or Lit. Left empty, the button says Second view |
 | **Quantity selector** | A quantity field with plus and minus buttons | None |
 | **Volume pricing** | Quantity price breaks, for stores using B2B catalogues with volume pricing | None |
 | **Buy buttons** | Add to cart, plus subscription options and the gift card recipient form where they apply | **Show dynamic checkout buttons**. On by default. Not shown on gift cards |
