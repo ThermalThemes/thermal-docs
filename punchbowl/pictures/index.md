@@ -66,7 +66,7 @@ The theme sends each screen a file of a fitting size, and never enlarges an imag
 | Product set | **Background image** | 2400 x 1600px .jpg |
 | Recipes and how-tos | Featured image of the blog post | 2000px wide or more, .jpg |
 | Recipe or how-to | **Image** | 2000 x 2000px .jpg |
-| Quotes | **Image**: a face or a logo | 480px wide .png, transparent for a logo |
+| Quotes | **Image**: a face or a logo | 480 x 480px .png, transparent for a logo |
 | Video | **Cover image** | 2400 x 1350px .jpg |
 | Collections | Collection image | 1600px wide or more, .jpg |
 | Brand | **Favicon** | 32 x 32px .png |
@@ -85,6 +85,10 @@ The opening image of a [Scrolling scene](../scrolling-scene/), and an [Image ban
 To show things being added, you also need a transparent image for each step. See [Step images](../scrolling-scene/#step-images).
 
 Any other photo works too. Set **Shape of the object** to **Whole picture**, and the heading stands on the photo.
+
+## Focal points
+
+Where a photo is cropped, the theme keeps its focal point in view. Set it on the image, in the theme editor or under **Content > Files**. An object behind a heading stays in the middle of the screen whatever its focal point is.
 
 ## Alt text
 

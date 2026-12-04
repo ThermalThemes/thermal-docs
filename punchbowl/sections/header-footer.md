@@ -9,7 +9,9 @@ These parts are on every page. In the theme editor they are in the **Header**, *
 
 ## Header
 
-The header uses words, not icons. The menu is on one side, your logo or store name in the middle, and search, account and cart on the other side.
+The header uses words, not icons. The menu is on one side, your logo or store name in the middle, and search, account and cart on the other side. On phones the account is a small drawing beside the cart.
+
+The account button shows when sign-in links are on in **Settings > Customer accounts** in the admin. The links in its panel come from the **Customer account main menu** under **Content > Menus**.
 
 - **Main menu**
 - **Desktop menu**: Links (default) or Menu button. See [below](#menu-button).
@@ -70,7 +72,7 @@ Blocks:
 | **Brand** | **Text**; **Information shown**: Logo, With text, or With text and social media icons (default). Without a logo, the store's name is shown. |
 | **Menu** | **Heading** and **Footer menu** |
 | **Newsletter signup** | **Heading** and **Text** |
-| **Sign in with Shop** | **Alignment**: Left (default) or Center. Shown only where Shop sign-in is available. |
+| **Follow on Shop** | **Alignment**: Left (default) or Center. Customers sign in with Shop and follow your store in the Shop app. Shown only where Shop offers it: [set up Follow on Shop](https://help.shopify.com/manual/online-store/themes/customizing-themes/follow-on-shop). |
 | App blocks and **Custom Liquid** | |
 
 A new installation starts with Newsletter signup, Menu and Brand. Policy links come from **Settings > Policies** in the admin. Social media links come from **Theme settings > Social media**.

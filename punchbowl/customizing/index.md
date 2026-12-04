@@ -11,7 +11,7 @@ Theme settings apply to the whole store. Open the theme editor and click **Theme
 
 - **Logo**. Shown in the header, on the password page and in the footer's **Brand** block. Without one, your store's name is shown.
 - **Inverse logo**. A light version of your logo, shown on dark backgrounds. Without it, the main logo is used.
-- **Logo width**. 50 to 300px. The default is 120px.
+- **Logo width**. 50 to 300px. The default is 120px. The header has a fixed height, so a square or tall logo stops growing when it fills it.
 - **Favicon**. The icon in the browser tab, 32 x 32px .png.
 
 ## Colors

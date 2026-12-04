@@ -70,4 +70,4 @@ Pages are made of sections. In the theme editor, click **Add section** to add on
 - **Secondary**: for a second choice beside it.
 - **Link**: an underlined link.
 
-Their colors come from the section's color scheme. Their corners come from **Theme settings > Headings and shapes > Button shape**. Over a Scrolling scene or an Image banner, every button is shown as an underlined link, whatever its style.
+Their colors come from the section's color scheme. Their corners come from **Theme settings > Headings and shapes > Button shape**. Over a Scrolling scene or an Image banner, **Link** suits most images.

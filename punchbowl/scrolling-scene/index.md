@@ -68,7 +68,7 @@ Give every step a **Product** or a **Product image**. A step with neither shows 
 
 ### Opening text
 
-The sentence beside the object before anything moves. Add **Text** and **Button** blocks inside it. Buttons show here as underlined links, whatever their style. **Show a link to the list** adds a link, "Skip to the list", for customers who want to buy right away.
+The sentence beside the object before anything moves. Add **Text** and **Button** blocks inside it. **Style** Link suits most images; Primary and Secondary show a real button. **Show a link to the list** adds a link, "Skip to the list", for customers who want to buy right away.
 
 ### Shopping list
 

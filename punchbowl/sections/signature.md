@@ -126,11 +126,11 @@ An image as large as the screen, with a heading, a text and links. Use it to ope
 - **Image**. 3200 x 1800px .jpg.
 - **Mobile image**. A tall photo, 1600 x 2850px .jpg. Without it, the first image is used.
 - **Shape of the object**
-  - **Whole picture** (default): for any photo. The heading stands on it, and the text stands on a corner of plain color, so it can be read.
+  - **Whole picture** (default): for any photo. The heading stands on it, and the text stands on a corner of plain color, so it can be read. Set the image's focal point to choose what stays in view.
   - **Round** and **Square**: for an object photographed from straight above. The heading passes behind a round object and stands beside a square one, as in the Scrolling scene.
 - **Heading, above the object** and **Heading, below the object**. Two short parts. With Whole picture, a long heading wraps.
 
-**Text** (fixed block) takes **Text** and **Button** blocks. Buttons show as underlined links, whatever their style. On a phone held sideways the text is left out and the links stay.
+**Text** (fixed block) takes **Text** and **Button** blocks. A new banner starts with **Style** Link; Primary and Secondary show a real button. On a phone held sideways the text is left out and the links stay.
 
 Other blocks you add to the section stand under the image.
 

@@ -18,13 +18,12 @@ The demo stores show the presets with products, images and text. Those don't com
 | **Checkbox shape** | Round | Square | Square | Square |
 | **Default color scheme** | Scheme 1, pale blue | Scheme 2, white | Scheme 1, lavender | Scheme 1, butter yellow |
 | **Shape of the object** in the Scrolling scene | Round | Square | Round | Round |
-| **Show free shipping bar** | Off | On | On | On |
 | **Products per row** in a collection | 4 | 3 | 4 | 4 |
 
 All four use **Text size** Standard, **Page width** Spacious, **Section spacing** Standard and **Product images** Cut-outs.
 
 ::: tip Free shipping bar
-Where the bar is on, set **Theme settings > Cart > Free shipping minimum** to your own amount, or turn the bar off. See [Cart](../sections/cart#free-shipping).
+The demo stores show it, and it is off after you install the theme, because the amount is your own. Turn it on and set the amount in **Theme settings > Cart**. See [Cart](../sections/cart#free-shipping).
 :::
 
 ## Punchbowl
