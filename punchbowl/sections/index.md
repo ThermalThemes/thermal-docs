@@ -11,8 +11,10 @@ Pages are made of sections. In the theme editor, click **Add section** to add on
 
 - **Blocks hold the content.** Most sections have blocks inside them. Some are fixed: they can't be removed or moved. Click a block to see its settings.
 - **Most sections take more blocks**: Heading, Subheading, Text, Button, Image, Collapsible row, Custom Liquid, and blocks from your apps.
-- **Every section has a Color scheme**, apart from the few that follow the page. See [Color schemes](../customizing/color).
+- **Almost every section has a Color scheme.** See [Color schemes](../customizing/color).
 - **Space between sections** is one setting for the whole store: **Theme settings > Layout > Section spacing**.
+- **Some settings appear only when they do something.** For example, **Rows** in a Featured collection is hidden when **Layout** is Carousel.
+- **Notes in the theme editor** say when customers don't see a section or block, and why. Customers never see the notes.
 
 ## Punchbowl sections
 
@@ -20,16 +22,19 @@ Pages are made of sections. In the theme editor, click **Add section** to add on
 
 | Section | What it is for |
 | --- | --- |
-| [Build-up](../build-up/) | Something being made as the customer scrolls, then the list |
-| [Shop by question](../questions/) | One problem and up to four products that help |
-| [Product set](../questions/#product-set) | Products laid out on one surface, with one price |
-| [Recipe](./signature#recipe) | One recipe or how-to with its picture and list |
-| [Recipe list](./signature#recipe-list) | The newest posts of a blog |
-| [Recipes with this product](./signature#recipes-with-this-product) | On product pages: what the product is used in |
+| [Scrolling scene](../scrolling-scene/) | Something being made as the customer scrolls, then the shopping list |
+| [Shop by need](../shop-by-need/) | One need or problem and up to four products for it |
+| [Product set](../shop-by-need/#product-set) | Products laid out on one background, with one price |
+| [Recipe or how-to](./signature#recipe-or-how-to) | One blog post with its image and shopping list |
+| [Recipes and how-tos](./signature#recipes-and-how-tos) | The newest posts of a blog |
+| [Made with this product](./signature#made-with-this-product) | On product pages: the posts that use the product |
 | [Large text list](./signature#large-text-list) | A few lines as large as the page |
-| [Product facts](./signature#product-facts) | A picture and plain facts |
+| [Product facts](./signature#product-facts) | An image and plain facts |
 | [Details list](./signature#details-list) | A statement and a short list, such as opening hours |
-| [Closing image](./signature#closing-image) | A picture as large as the screen to end a page |
+| [Image banner](./signature#image-banner) | An image as large as the screen, with a heading |
+| [Testimonials](./signature#quotes) | What customers said |
+| [Press and logos](./signature#quotes) | Publications and their logos |
+| [Video](./signature#video) | A video with sound, uploaded or from YouTube or Vimeo |
 
 ## Standard sections
 
@@ -44,17 +49,25 @@ Pages are made of sections. In the theme editor, click **Add section** to add on
 - [Cart](./cart)
 - [Search](./search)
 - [Header and footer](./header-footer)
-- [Recipe page](../recipes/), [article, blog, page, collections page, password page and page not found](./standard#other-pages)
+- [Recipe or how-to page](../recipes-and-how-tos/), [article, blog, page, collections page, password page and page not found](./standard#other-pages)
 
 ## Shared blocks
 
 | Block | Settings |
 | --- | --- |
-| **Heading** | **Text**; **Emphasis**: Quiet, Standard, Strong or Display. Text in italics takes the accent color. |
+| **Heading** | **Text**; **Size**: Small, Medium (default), Large or Extra large. Text in italics takes the accent color. |
 | **Subheading** | **Text**. A short line above a heading. |
 | **Text** | **Text** |
-| **Button** | **Label** and **Link** |
-| **Image** | **Image**; **Media ratio**: Natural, Square, Portrait, Landscape or Wide; **Link** |
+| **Button** | **Label**; **Link**; **Style**: Primary (default), Secondary or Link |
+| **Image** | **Image**; **Image shape**: Original (default), Square (1:1), Portrait (4:5), Landscape (3:2) or Wide (16:9); **Link** |
 | **Collapsible row** | **Heading** and **Text** |
 | **Custom Liquid** | **Liquid code** |
-| **Section header** | A fixed block at the top of many sections. It holds headings, text and a button. **Alignment**: Start or Center. |
+| **Section header** | A fixed block at the top of many sections. It holds headings, text and a button. **Alignment**: Left (default) or Center. |
+
+### Button styles {#buttons}
+
+- **Primary**: the main button. Use one to a section.
+- **Secondary**: for a second choice beside it.
+- **Link**: an underlined link.
+
+Their colors come from the section's color scheme. Their corners come from **Theme settings > Headings and shapes > Button shape**. Over a Scrolling scene or an Image banner, every button is shown as an underlined link, whatever its style.

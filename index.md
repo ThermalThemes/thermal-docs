@@ -30,7 +30,7 @@ features:
     link: /mammoth/
     linkText: Read the docs
   - title: Punchbowl
-    details: Sells by showing how things come together. A scene that fills in as you scroll, then the list of what went in, ready to buy. Four presets for food, skincare, yarn and plants, recipe and how-to pages, filtering, cart drawer, five languages.
+    details: Sells by showing how things come together. A scene that fills in as you scroll, then the list of what went in, ready to buy. Four presets for food, skincare, yarn and plants, recipes and how-tos, filtering, cart drawer, five languages.
     link: /punchbowl/
     linkText: Read the docs
 ---

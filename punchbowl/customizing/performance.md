@@ -1,46 +1,51 @@
 ---
-title: "Performance and picture sizes"
-description: "What Punchbowl does to load fast, and what you can do: picture files for the build-up, videos, apps and sections."
+title: "Performance and image sizes"
+description: "What Punchbowl does to load fast, and what you can do: image files for the scrolling scene, videos, apps and sections."
 ---
 
-# Performance and picture sizes
+# Performance and image sizes
 
 ## What the theme does
 
-- Sends each screen a picture of a fitting size, in a modern format where the browser supports it.
-- Loads pictures further down the page when the customer gets near them. The first picture of the page comes first.
-- Keeps the place of a picture free while it loads, so the page doesn't jump.
+- Sends each screen an image of a fitting size, in a modern format where the browser supports it.
+- Loads images further down the page when the customer gets near them. The first image of the page comes first.
+- Keeps the place of an image free while it loads, so the page doesn't jump.
 - Loads the script of a section only on pages that use it.
 - Works without scripts: lists, filters, sorting and the cart page are ordinary forms and links.
 
-## The build-up
+## The scrolling scene
 
-The opening is the heaviest part of most home pages, because its pictures are large.
+The opening is the heaviest part of most home pages, because its images are large.
 
 - Save the scene as .jpg. Plain surfaces, such as a cloth or a tile, make small files.
-- Add a **Picture on a phone**. Phones then load a picture made for them, and show more of it.
-- Save step pictures at 1600 x 1600px as .png, not larger.
+- Add a **Mobile image**. Phones then load an image made for them, and show more of it.
+- Save step images at 1600 x 1600px as .png, not larger.
 - Three steps load faster than four.
-- Use one Build-up to a page.
+- Use one Scrolling scene to a page.
 
-## Picture sizes
+## Image sizes
 
-The full table is in [Pictures](../pictures/#image-sizes). In short:
+The full table is in [Images](../pictures/#image-sizes). In short:
 
-| Picture | Upload |
+| Image | Upload |
 | --- | --- |
 | Scene | 3200 x 1800px .jpg |
 | Scene on a phone | 1600 x 2850px .jpg |
-| Step picture | 1600 x 1600px .png |
+| Step image | 1600 x 1600px .png |
 | Product | 1600px or more on the longest side |
-| Recipe | 2000px wide or more, .jpg |
+| Recipe or how-to | 2000px wide or more, .jpg |
 
-Don't upload a small file that was enlarged. It is heavier and not sharper. If pictures look soft, the original is too small.
+Don't upload a small file that was enlarged. It is heavier and not sharper. If images look soft, the original is too small.
 
 ## Videos
 
-- The video in **Media with text** plays without sound while it is on screen. Keep it short.
-- Add an **Image** there as well. It is shown until the video plays.
+- The video in **Media with text** plays without sound while it is on screen. Keep it short, and add an **Image**. It is shown until the video plays.
+- In the **Video** section, nothing loads from YouTube or Vimeo until a customer presses play. Add a **Cover image**.
+
+## Product cards
+
+- **Show second image on hover** loads a second photo for cards. Phones never load it.
+- A smaller number under **Products per page** makes a collection page lighter.
 
 ## Apps
 

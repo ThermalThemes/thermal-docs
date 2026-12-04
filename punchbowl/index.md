@@ -9,11 +9,11 @@ Punchbowl is a Shopify theme for stores whose products are used together. It sho
 
 Three parts carry the theme:
 
-- **The build-up.** A scene that fills in as the customer scrolls: an empty plate, pot or tile, then one product after another doing its work. It ends with the list. See [The build-up](./build-up/).
-- **The list.** Amounts, products and plain items, with a control for how much to make. Prices, total and cart follow. See [The list](./list/).
-- **The question.** One problem to a section ("It's dry."), why it happens, and the products that help. See [Questions and product sets](./questions/).
+- **The scrolling scene.** A scene that fills in as the customer scrolls: an empty plate, pot or tile, then one product after another doing its work. It ends with the list. See [The scrolling scene](./scrolling-scene/).
+- **The shopping list.** Amounts, products and plain items, with a control for how much to make. Prices, total and cart follow. See [The shopping list](./list/).
+- **Shop by need.** One need or problem to a section ("It's dry."), why, and the products that help. See [Shop by need and product sets](./shop-by-need/).
 
-Each part works with ordinary photos. Pictures with a transparent background let it do more. [Pictures](./pictures/) explains which pictures do what, and the sizes to upload.
+Each part works with ordinary photos. Images with a transparent background let it do more. [Images](./pictures/) explains which images do what, and the sizes to upload.
 
 ## Who it suits
 
@@ -23,23 +23,23 @@ Each part works with ordinary photos. Pictures with a transparent background let
 - Plants, pots and garden supplies.
 - Any store with products that go together into something.
 
-Punchbowl suits small and medium catalogs best. Collections show 24 products to a page and work with filters, so larger catalogs work too.
+Punchbowl suits small and medium catalogs best. Collections show up to 48 products to a page and work with filters, so larger catalogs work too.
 
 ## What you get
 
 - **Four presets**: Punchbowl (food and pantry), Bare Minimum (skincare), Loose Ends (yarn and craft) and Still Alive (plants). See [Presets](./presets/).
-- **Sections of its own**: Build-up, Shop by question, Product set, Recipe, Recipe list, Recipes with this product, Large text list, Product facts, Details list and Closing image. See [Punchbowl sections](./sections/signature).
+- **Sections of its own**: Scrolling scene, Shop by need, Product set, Recipe or how-to, Recipes and how-tos, Made with this product, Large text list, Product facts, Details list, Image banner, Quotes and Video. See [Punchbowl sections](./sections/signature).
 - **Standard sections** for everything else a store needs. See [Standard sections](./sections/standard).
-- **Recipe and how-to pages** made from your blog posts. See [Recipe and how-to pages](./recipes/).
+- **Recipes, routines, patterns and how-tos** made from your blog posts. See [Recipes and how-tos](./recipes-and-how-tos/).
 - **Product pages** built from blocks you can reorder, and a color for each product if you want one. See [Product page](./sections/product-page).
-- **A cart drawer or a cart page**, filters and sorting, and search with suggestions.
+- **A cart drawer or a cart page** with an optional free shipping bar, filters and sorting, and search with suggestions.
 - **Five languages** for the theme's own words: English, German, Spanish, French and Italian. Right-to-left languages are supported.
 
 ## Where to start
 
 1. [Install and set up](./getting-started/)
-2. [The build-up](./build-up/)
+2. [The scrolling scene](./scrolling-scene/)
 3. [Product data](./product-data/): the metafields, and how to create them
-4. [The list](./list/)
+4. [The shopping list](./list/)
 
 If you are stuck, see the [FAQ](./faq/) or [contact us](./contact/).

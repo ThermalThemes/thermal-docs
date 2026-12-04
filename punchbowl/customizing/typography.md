@@ -9,9 +9,9 @@ Punchbowl has one loud font for headings and one plain font for everything else.
 
 | Setting | Used for |
 | --- | --- |
-| **Heading font** | Headings, questions, recipe titles, product titles on their page, the store's name |
-| **Body font** | Text, buttons, the menu, product names on cards and in the cart |
-| **Accent font** | Subheadings and small labels |
+| **Heading font** | Headings, titles of blog posts, product titles on their page, short quotes, the store's name |
+| **Body font** | Text, the menu, product names on cards and in the cart |
+| **Accent font** | Subheadings, labels and buttons |
 
 Find them under **Theme settings > Typography**.
 
@@ -33,8 +33,8 @@ A heading with a larger size than its neighbor is usually just shorter. To make 
 
 | Where | How it behaves |
 | --- | --- |
-| Build-up and Closing image | Two parts, each on one line |
-| Shop by question, **What is wrong** | One line |
+| Scrolling scene and Image banner | Two parts, each on one line. On an Image banner with Whole picture, a long heading wraps. |
+| Shop by need, **Heading** | One line |
 | Product title on its page | Two lines, or more if the title is very long |
 | Section headings | As many lines as needed |
 
@@ -42,7 +42,7 @@ A heading with a larger size than its neighbor is usually just shorter. To make 
 
 - Heavy fonts suit the theme best. Thin ones look weak at large sizes.
 - Condensed fonts give the largest headings.
-- Check the question sections and the product page first. They show the most.
+- Check the Shop by need sections and the product page first. They show the most.
 - Make sure the font has the characters your languages need.
 
 The presets use Sofia Sans Condensed (Punchbowl), Abril Fatface (Bare Minimum), Caprasimo (Loose Ends) and Bagel Fat One (Still Alive).
@@ -51,12 +51,16 @@ The presets use Sofia Sans Condensed (Punchbowl), Abril Fatface (Bare Minimum), 
 
 Pick a font with a medium and a bold weight. The theme uses weight, not capitals or color, to make names, prices and buttons stand out.
 
+## Heading size
+
+**Theme settings > Headings and shapes > Heading size** is Small or Standard (default). Small makes every large heading smaller, at 70 percent. Choose it for a calmer look. A heading that had little room was already smaller and may change less.
+
 ## Text size
 
-**Text size** is Compact, Standard (default) or Large. It changes text and section headings across the store.
+**Text size** is Small, Standard (default) or Large. It changes text across the store.
 
 ## Sizes in Heading blocks
 
-A **Heading** block has an **Emphasis** setting: Quiet, Standard, Strong or Display. Use one Display heading to a page at most.
+A **Heading** block has its own **Size**: Small, Medium (default), Large or Extra large. Use one Extra large heading to a page at most.
 
 Text in italics inside a Heading block is shown in the scheme's accent color, not slanted.

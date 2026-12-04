@@ -57,17 +57,17 @@ export default defineConfig({
           items: [
             { text: 'Install and set up', link: '/punchbowl/getting-started/' },
             { text: 'Presets', link: '/punchbowl/presets/' },
-            { text: 'Pictures', link: '/punchbowl/pictures/' },
+            { text: 'Images', link: '/punchbowl/pictures/' },
           ],
         },
         {
           text: 'Guides',
           collapsed: false,
           items: [
-            { text: 'The build-up', link: '/punchbowl/build-up/' },
-            { text: 'The list', link: '/punchbowl/list/' },
-            { text: 'Recipe and how-to pages', link: '/punchbowl/recipes/' },
-            { text: 'Questions and product sets', link: '/punchbowl/questions/' },
+            { text: 'The scrolling scene', link: '/punchbowl/scrolling-scene/' },
+            { text: 'The shopping list', link: '/punchbowl/list/' },
+            { text: 'Recipes and how-tos', link: '/punchbowl/recipes-and-how-tos/' },
+            { text: 'Shop by need and product sets', link: '/punchbowl/shop-by-need/' },
           ],
         },
         {
@@ -85,7 +85,7 @@ export default defineConfig({
             { text: 'Color schemes', link: '/punchbowl/customizing/color' },
             { text: 'Typography', link: '/punchbowl/customizing/typography' },
             { text: 'Translations and languages', link: '/punchbowl/customizing/translations' },
-            { text: 'Performance and picture sizes', link: '/punchbowl/customizing/performance' },
+            { text: 'Performance and image sizes', link: '/punchbowl/customizing/performance' },
             { text: 'Accessibility', link: '/punchbowl/customizing/accessibility' },
           ],
         },

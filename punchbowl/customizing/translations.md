@@ -7,7 +7,7 @@ description: "The languages Punchbowl ships with, how to change its wording, how
 
 ## Languages that come with the theme
 
-The theme's own words, such as "Add to cart", "Skip to the list" and "Got some already? Untick it.", come in:
+The theme's own words, such as "Add to cart", "Skip to the list" and "Got some already? Uncheck it.", come in:
 
 - English
 - German
@@ -27,7 +27,7 @@ Words in double braces, such as `{{ count }}`, are filled in by the theme. Keep 
 
 ## Translate your own content
 
-What you write yourself is translated outside the theme: products, recipes, the text in sections, and metafields.
+What you write yourself is translated outside the theme: products, blog posts, the text in sections, and metafields.
 
 1. Add the language under **Settings > Languages**.
 2. Install Shopify's free **Translate & Adapt** app, or another translation app.
@@ -37,20 +37,21 @@ For a language the theme does not include, translate the theme's words in the sa
 
 ### Lists
 
-Translate each line of `custom.list` and keep the marks `|`, `*`, `=` and `+`. Products are matched by order, so a translated list sells the same products. See [The list](../list/#in-other-languages).
+Translate each line of `custom.list` and keep the marks `|`, `*`, `=` and `+`. Products are matched by order, so a translated list sells the same products. See [The shopping list](../list/#in-other-languages).
 
 - Teaspoons, tablespoons and cups are only converted when they are written as `tsp`, `tbsp` and `cup`. Grams and milliliters are converted in every language. Other units stay as you typed them, and their numbers grow.
+- The words between the two numbers of a range are understood in all five languages, as in `2 bis 3`.
 - `(s)` and `(es)` add an s or es. For plurals that are made in another way, write the plural only.
 
 ## Right-to-left languages
 
-The layout turns around by itself for languages such as Arabic and Hebrew. **Start** and **End** in settings follow the reading direction: Start is the left side in English and the right side in Arabic. The scene in the build-up keeps its direction, because it is a picture. Its words and the list turn around.
+The layout turns around by itself for languages such as Arabic and Hebrew. **Left** and **Right** in settings swap: an image you put on the left in English is on the right in Arabic. The image in the scrolling scene keeps its direction, because it is an image. Its words and the list turn around.
 
 ## Country and language selectors
 
 Customers can choose a country, and with it a currency, and a language.
 
-- In the **Header**, set **Country and language** to Both (default), Country, Language or None.
-- In the **Footer**, set **Detail** to Complete.
+- In the **Header**, set **Country and language selectors** to Both (default), Country, Language or None.
+- In the **Footer**, set **Information shown** to Everything.
 
 A selector is shown only when your store sells in more than one country or language.

@@ -12,6 +12,6 @@ New versions are listed here, newest first. You find your own version beside the
 First release.
 
 - Four presets: Punchbowl, Bare Minimum, Loose Ends and Still Alive
-- Build-up, Shop by question, Product set, Recipe, Recipe list, Recipes with this product, Large text list, Product facts, Details list and Closing image
-- Recipe and how-to pages made from blog posts
+- Scrolling scene, Shop by need, Product set, Recipe or how-to, Recipes and how-tos, Made with this product, Large text list, Product facts, Details list, Image banner, Quotes and Video
+- Recipes and how-tos made from blog posts, with a shopping list customers can buy
 - English, German, Spanish, French and Italian

@@ -43,7 +43,7 @@ Don't send us passwords.
 - Changes to the theme's code, and problems caused by them
 - Custom design or development
 - Third-party apps
-- Making or editing pictures, and writing your content
+- Making or editing images, and writing your content
 - General questions about Shopify, such as payments, shipping and taxes. [Shopify Support](https://help.shopify.com/) helps with those.
 
 ::: warning Duplicate the theme before editing code

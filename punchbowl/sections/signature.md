@@ -1,71 +1,73 @@
 ---
 title: "Punchbowl sections"
-description: "Settings of Punchbowl's own sections: Build-up, Shop by question, Product set, Recipe, Recipe list, Recipes with this product, Large text list, Product facts, Details list and Closing image."
+description: "Settings of Punchbowl's own sections: Scrolling scene, Shop by need, Product set, Recipe or how-to, Recipes and how-tos, Made with this product, Large text list, Product facts, Details list, Image banner, Quotes and Video."
 ---
 
 # Punchbowl sections
 
-## Build-up
+## Scrolling scene
 
-The opening. See the full guide: [The build-up](../build-up/).
+The opening. See the full guide: [The scrolling scene](../scrolling-scene/).
 
 - **Color scheme**
-- Fixed blocks: **Scene** (with up to four **Step** blocks), **Opening words** and **List**
+- **Blog post**. A post with a shopping list.
+- **Shopping list color scheme**
+- Fixed blocks: **Image and steps** (with up to four **Step** blocks), **Opening text** and **Shopping list**
 
-## Shop by question
+## Shop by need
 
-One problem and the products that help. See the full guide: [Questions and product sets](../questions/).
+One need or problem, and the products for it. See the full guide: [Shop by need](../shop-by-need/).
 
-- **Collection**. The first four products are shown.
-- **Large lines beside one product**: Product (default) or Blocks
+- **Collection**. Its first four products are shown.
 - **Color scheme**
-- Fixed blocks: **Words**, and **Lines** when the setting above is Blocks and the question has one product
+- **Large text beside a single product**: From the product (default) or Typed here
+- Fixed blocks: **Text**, and **Lines** for a single product
 
 ## Product set
 
-Products laid out on one surface. See the full guide: [Product set](../questions/#product-set).
+Products laid out on one background. See the full guide: [Product set](../shop-by-need/#product-set).
 
 - **The set**. A product that is the whole set, with its own price.
 - **Color scheme**
-- Fixed blocks: **Surface** (with up to five **Thing in the set** blocks) and **Words**
+- Fixed blocks: **Products on a background** (with up to five **Product in the set** blocks) and **Text**
 
-## Recipe {#recipe}
+## Recipe or how-to {#recipe-or-how-to}
 
-One recipe: its picture on one side, its title and list on the other. The products can be bought from here.
+One thing to make or do: its image on one side, its title and shopping list on the other. The products can be bought from here.
 
-- **Recipe**. A blog post with a list. See [The list](../list/#metafields).
-- **Detail**
-  - **Minimal**: the title and the list
-  - **Standard** (default): the excerpt too
-  - **Complete**: the steps too, under the list
-- **Media position**: Start (default) or End
+- **Blog post**. A post with a shopping list. See [The shopping list](../list/#metafields). Without one, the items you add to the Shopping list block are used.
+- **Information shown**
+  - **Shopping list**
+  - **With excerpt** (default)
+  - **With excerpt and text**: also the post's text, under the list
+- **Media position**: Left (default) or Right
 - **Color scheme**
-- Fixed block: **List**, for a note under the button
+- Fixed blocks: **Image** and **Shopping list**
 
-Without a recipe, the section shows the lines of its List block, without a picture. Choose a recipe to get both.
+The **Image** block has one setting, **Image**. Use it to replace the blog post's image, or to add one when no blog post is chosen. Without any image, the list stands alone in the middle, and **Media position** does nothing.
 
-**Examples.** A food store shows the dish of the month with Complete. A yarn store shows its simplest pattern with Standard. A plant store shows how to repot.
+**Examples.** A food store shows the dish of the month with With excerpt and text. A skincare store shows the evening routine. A yarn store shows its simplest pattern. A plant store shows how to repot.
 
-## Recipe list {#recipe-list}
+## Recipes and how-tos {#recipes-and-how-tos}
 
-The newest post of a blog as a large picture, and the next few as a short list beside it. It works for any blog, also for posts without a list.
+The newest post of a blog as a large image, and the next few as a short list beside it. It works for any blog, also for posts without a shopping list.
 
 - **Blog**
-- **Density**: how many posts are shown in all. Roomy 3, Standard (default) 4, Compact 5.
+- **Number of posts**: Three, Four (default) or Five
 - **Color scheme**
 - Fixed block: **Section header**
 
-Each post shows its title, its excerpt and its `custom.time`. The words of the large one stand on the **Overlay color scheme** from the theme settings.
+Each post shows its title, its excerpt and its time, if `custom.time` is filled in. The text of the large one stands on the **Overlay color scheme** from the theme settings.
 
-## Recipes with this product {#recipes-with-this-product}
+## Made with this product {#made-with-this-product}
 
-For product pages. It looks through the newest 50 posts of a blog and shows up to four whose list sells the product on the page. When there is only one, its whole list is shown and can be bought.
+For product pages. It looks through the newest 50 posts of a blog and shows up to four whose shopping list has the product on the page. When there is only one, its whole list is shown and can be bought.
 
 - **Blog**
 - **Color scheme**
 - Fixed block: **Section header**
 
-When no post uses the product, customers don't see the section. You can leave it on the template for all products.
+When no post uses the product, customers don't see the section, and the theme editor says so. You can leave it on the template for all products.
 
 It looks at `custom.list_products`. A product that is only named in the text of a list is not found.
 
@@ -73,50 +75,115 @@ It looks at `custom.list_products`. A product that is only named in the text of 
 
 A small heading and a few very large lines.
 
-- **Source**
-  - **Product** (default): the lines of the product's `custom.uses` metafield, up to five. On product pages only.
-  - **Blocks**: your own lines. Use this on every other page.
+- **Lines**
+  - **From the product** (default): the product's Uses metafield (`custom.uses`), up to five lines
+  - **Typed here**: your own lines
 - **Color scheme**
 - Fixed blocks: **Section header** and **Lines**
 
-Each **Line** block has a **Text**, a **Link** and an **Aside**: a few small words after the line, such as a time or a price.
+Each **Line** block has a **Text**, a **Link** and a **Small text at the end**, such as a price.
 
-With **Source** on Product, a product without uses shows customers no section. In the theme editor you see the blocks instead, so you can select them.
+On a product without uses, customers don't see the section when it is set to From the product. On a page without a product, your own lines are shown with both settings.
 
 ## Product facts {#product-facts}
 
-A picture and a list of facts.
+An image and a list of facts.
 
-- **Source**
-  - **Product** (default): the product's `custom.facts` metafield. On product pages only.
-  - **Blocks**: your own facts
+- **Facts**
+  - **From the product** (default): the product's Facts metafield (`custom.facts`)
+  - **Typed here**: your own rows, the same on every product
 - **Color scheme**
-- Fixed blocks: **Picture**, **Section header** and **List**
+- Fixed blocks: **Image**, **Section header** and **Rows**
 
-**Picture** has one setting, **Image**. Left empty on a product page, the product's second picture is used. **List** holds **Row** blocks, each with **Heading**, **Text** and **Aside**.
+**Image** has one setting, **Image**. Without one, a product page shows the product's second image. **Rows** holds **Row** blocks, each with a **Heading**, a **Text** and a **Small text at the end**.
 
-With **Source** on Product, a product without facts shows customers no section.
+On a product without facts, customers don't see the section when it is set to From the product.
 
 ## Details list {#details-list}
 
 A statement on one side and a short list on the other: opening hours, what is in stock this month, where things come from.
 
 - **Color scheme**
-- Fixed blocks: **Section header** for the statement, and **List**
+- Fixed blocks: **Section header** for the statement, and **Rows**
 
-**List** has a **Heading** and **Row** blocks. Each **Row** has a **Heading** (the name), a **Text** and an **Aside** at the end of the line.
+**Rows** has a **Heading** and **Row** blocks. Each **Row** has a **Heading** (the name), a **Text** and a **Small text at the end**.
 
-| Store | Heading | Text | Aside |
+| Store | Heading | Text | Small text at the end |
 | --- | --- | --- | --- |
 | Food | Olive oil | Pressed in October | 400 tins |
+| Skincare | Refills | Send three empties back | Free |
 | Yarn | Saturday | Open table, bring your knitting | 10 to 4 |
 | Plants | Ferns | Back in stock | March |
 
-## Closing image {#closing-image}
+## Image banner {#image-banner}
 
-A picture as large as the screen, with a heading tucked behind what is in the middle of it.
+An image as large as the screen, with a heading, a text and links. Use it to open a page, or to end one.
 
+- **Color scheme**. The heading, the text and the links take their colors from it. Pick one that reads well on your image.
+
+**Image** (fixed block)
+
+- **Image**. 3200 x 1800px .jpg.
+- **Mobile image**. A tall photo, 1600 x 2850px .jpg. Without it, the first image is used.
+- **Shape of the object**
+  - **Whole picture** (default): for any photo. The heading stands on it, and the text stands on a corner of plain color, so it can be read.
+  - **Round** and **Square**: for an object photographed from straight above. The heading passes behind a round object and stands beside a square one, as in the Scrolling scene.
+- **Heading, above the object** and **Heading, below the object**. Two short parts. With Whole picture, a long heading wraps.
+
+**Text** (fixed block) takes **Text** and **Button** blocks. Buttons show as underlined links, whatever their style. On a phone held sideways the text is left out and the links stay.
+
+Other blocks you add to the section stand under the image.
+
+When the banner is the first section of a page, its heading is the page's main heading. With Round or Square, the header has no background until the banner has passed. With Whole picture, the header keeps its own background.
+
+| Store | Image | Shape of the object | Heading |
+| --- | --- | --- | --- |
+| Food | An empty plate with crumbs | Round | All / gone |
+| Skincare | A wet bathroom tile | Square | That's / it |
+| Yarn | A finished hat | Round | It's a / hat |
+| Plants | A room full of plants | Whole picture | Come / in |
+
+## Quotes: Testimonials, Press and logos {#quotes}
+
+What customers and publications said, with their names, faces or logos. The **Add section** list has two entries: **Testimonials** and **Press and logos**. Both add the same section, called **Quotes**, with different blocks to start from.
+
+- **Layout**: Grid (default) or Carousel
 - **Color scheme**
-- Fixed block: **Scene**, with the same settings as in the [Build-up](../build-up/#scene)
+- Fixed blocks: **Section header** and **Quotes**, which holds **Quote** blocks
 
-Steps are not shown in this section. Choose the same **Shape of the object** as in the Build-up if you use the same picture.
+Each **Quote** block has four settings. What you fill in decides what is shown:
+
+| You fill in | Customers see |
+| --- | --- |
+| **Quote** and **Who said it** | The words, then the name. Short quotes are larger. |
+| **Quote**, **Who said it** and **Image** | The same with a small square face, or with a logo when the image is wider than it is tall |
+| **Image** only, and **Who said it** | The logo. The name is read out by screen readers. |
+| **Who said it** only | The name in large type |
+| Nothing | Nothing. A note in the theme editor says so. |
+
+- **Link** leads to the article or the review.
+- **Image**: 480px wide .png. For a logo, use a transparent background. On a dark color scheme, use a light logo.
+- Quotation marks are added in the language of the page, unless the quote starts with its own.
+- **Grid** puts three quotes in a row on large screens, two on tablets and one on phones. Logos and names come after the quotes.
+- **Carousel** never moves on its own.
+- On a light color scheme, a logo's white background disappears.
+
+Use real quotes, word for word, and only from people who agreed.
+
+## Video {#video}
+
+A video that customers start themselves, with sound and the player's own controls.
+
+- **Width**: Full (default) or Page
+- **Color scheme**
+
+**Video** (fixed block)
+
+- **Heading**. Shown large above the video. Screen readers say it too.
+- **Video**. A video you upload. If it is taller than wide, it stands beside its heading on large screens.
+- **YouTube or Vimeo link**. Used when no video is uploaded. Nothing loads from YouTube or Vimeo until a customer presses play. Unlisted Vimeo links work.
+- **Cover image**. 2400 x 1350px .jpg. Shown until the video plays. Without it, an uploaded video shows its first image.
+
+A new section starts with an example video from YouTube. Replace it. With no video and no link, customers don't see the section.
+
+For a short video without sound that plays on its own, use [Media with text](./standard#media-with-text).

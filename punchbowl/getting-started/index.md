@@ -5,7 +5,7 @@ description: "Install Punchbowl, choose a preset and set up the essentials, in t
 
 # Install and set up
 
-You can do the first six steps without any special pictures or metafields. Add those later, one product or recipe at a time.
+You can do the first six steps without any special images or metafields. Add those later, one product or blog post at a time.
 
 ## Install the theme
 
@@ -16,7 +16,7 @@ You can do the first six steps without any special pictures or metafields. Add t
 You can set up and preview the theme before you buy it. Shopify asks you to buy it when you publish.
 
 ::: tip What comes with the theme
-The theme comes with its settings, pages and sections. The products, pictures, recipes and text in the demo stores do not come with it. New sections show placeholders until you choose your own products and pictures.
+The theme comes with its settings, pages and sections. The products, images, blog posts and text in the demo stores do not come with it. Most new sections show placeholders until you choose your own products and images.
 :::
 
 ## Set up the essentials
@@ -26,62 +26,64 @@ The theme comes with its settings, pages and sections. The products, pictures, r
 In the theme editor, open **Theme settings > Brand**.
 
 - **Logo**: your main logo. Without one, the header shows your store's name in the heading font.
-- **Inverse logo**: a light version for dark backgrounds.
+- **Inverse logo**: a light version of your logo, for dark backgrounds.
 - **Logo width** and **Favicon**.
 
 ### 2. Set up your menus
 
 Menus are edited in the Shopify admin under **Content > Menus**. The header uses the main menu and the footer uses the footer menu, unless you choose others in those sections. See [Header and footer](../sections/header-footer).
 
-### 3. Choose how product pictures are shown
+### 3. Choose how product images are shown
 
-Open **Theme settings > Products > Product pictures**.
+Open **Theme settings > Products > Product images**.
 
-- **Cut-out** (default): .png and .webp pictures stand free on the page. All others are shown as square photos.
-- **Photo**: every product picture is shown as a square photo.
+- **Cut-outs** (default): .png and .webp images stand free on the page. All others are shown as photos.
+- **Photos**: every product image is shown as a photo.
 
-If your product pictures are .png or .webp files with a white background, choose **Photo**. See [Pictures](../pictures/).
+**Photo shape** under it makes photos square, portrait, or leaves them as they are.
+
+If your product images are .png or .webp files with a white background, choose **Photos**. See [Images](../pictures/).
 
 ### 4. Fill in the opening
 
-On the home page, click **Build-up** and then the **Scene** block inside it.
+On the home page, click **Scrolling scene** and then the **Image and steps** block inside it.
 
 1. Choose an **Image**: the thing your products make, seen from above, before anything is added.
-2. Write the two parts of the heading: **Heading, first part** and **Heading, second part**. One or two words each work best.
+2. Write the two parts of the heading: **Heading, above the object** and **Heading, below the object**. One or two words each work best.
 3. Open each **Step** block. Choose a **Product**, and write a **Heading** and a short **Text**.
-4. In the **List** block, choose a **Recipe** or fill in the **Line** blocks.
+4. Open the **Shopping list** block and fill in the **Shopping list item** blocks. Or click the section itself and choose a **Blog post** that has a list.
 
-One picture is enough to start. [The build-up](../build-up/) explains how to add a picture to each step.
+One image is enough to start. [The scrolling scene](../scrolling-scene/) explains how to add an image to each step.
 
-### 5. Ask your questions
+### 5. Name what customers need
 
-The home page has four **Shop by question** sections. For each one, choose a **Collection** and write the words in its **Words** block. Remove the sections you don't need. See [Questions and product sets](../questions/).
+The home page has several **Shop by need** sections. For each one, choose a **Collection** and write the words in its **Text** block. Remove the sections you don't need. See [Shop by need and product sets](../shop-by-need/).
 
-### 6. Choose blogs, products and recipes for the rest
+### 6. Choose products and blog posts for the rest
 
-- **Product set**: choose **The set**, and the things in it in the **Surface** block.
-- **Recipe**: choose a blog post under **Recipe**.
-- **Recipe list**: choose a **Blog**.
-- **Closing image**: choose an **Image** in its **Scene** block.
+- **Product set**: choose **The set**, and the products in it in the **Products on a background** block.
+- **Recipe or how-to**: choose a **Blog post**.
+- **Recipes and how-tos**: choose a **Blog**.
+- **Image banner**: choose an **Image** in its **Image** block.
 
-Remove the sections you don't use. A section you leave empty shows placeholders to your customers.
+Remove the sections you don't use. A section you leave empty can show placeholders to your customers. A few sections hide themselves instead. A note in the theme editor says when they do.
 
 ### 7. Create the metafields you want
 
-Lists on recipe pages, the real size of a pack, taste words, uses, facts and product colors are read from metafields. All of them are optional. [Product data](../product-data/) has the table and the steps.
+Shopping lists on blog posts, the real size of a product, traits, uses, facts, badges and product colors are read from metafields. All of them are optional. [Product data](../product-data/) has the table and the steps.
 
 ### 8. Choose drawer or page for the cart
 
-Open **Theme settings > Cart > Cart type** and choose **Drawer** or **Page**.
+Open **Theme settings > Cart > Cart type** and choose **Drawer** or **Page**. If **Show free shipping bar** is on, set **Free shipping minimum** to the amount in your shipping rates.
 
 ## Before you publish
 
-- Open the home page on a phone. The build-up has its own layout there.
-- Turn on reduced motion on your device and look at the home page again. See [What other customers see](../build-up/#without-the-animation).
+- Open the home page on a phone. The scrolling scene has its own layout there.
+- Turn on reduced motion on your device and look at the home page again. See [What other customers see](../scrolling-scene/#without-the-animation).
 - Add a whole list to the cart and check the quantities.
 - Open a product with several variants, one that is on sale and one that is sold out.
 - Set up filters in Shopify's **Search & Discovery** app. See [Collection and filtering](../sections/collection).
-- Give pages their templates. In the admin, open the page and choose **contact** or **about** under **Theme template**. For recipes, open the blog post and choose **recipe**.
+- Give pages their templates. In the admin, open the page and choose **contact** or **about** under **Theme template**. For recipes and how-tos, open the blog post and choose **shopping-list**.
 
 ## Good to know
 

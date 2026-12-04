@@ -13,7 +13,7 @@ The **Search overlay** section is in the Header group. Its one setting is **Colo
 
 ## Search page
 
-The field shows what was searched for and can be changed in place. Products come first, as cards with filters and sorting. Blog posts follow as tiles with their picture and time, and then pages as links. There are 24 results to a page.
+The field shows what was searched for and can be changed in place. Products come first, as cards with filters and sorting. Blog posts follow as tiles with their image and, if they have one, their time, and then pages as links. There are 24 results to a page.
 
 - **Color scheme**
 
