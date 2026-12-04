@@ -23,8 +23,8 @@ How a product image appears depends on the file you uploaded.
 | Your image | How Mammoth shows it |
 | --- | --- |
 | A **.png with a transparent background** (a cut-out) | The object **stands on the line**. The theme finds the lowest solid part of the object and sets it on the Shelf. |
-| A **.jpg**, or a .png with no transparency | The image is **framed**: shown whole in a 4:5 frame whose bottom edge is the line. |
-| Any image, where a section's **Image style** is set to **Photograph** | The image **fills** a 4:5 frame, cropped to fit. |
+| A **.jpg**, or a .png with no transparency | The image **stands whole on the line at its own shape** on product cards, in the Product rail, Tabbed collections and recommendations. Elsewhere it is framed at 4:5. |
+| Any image, where a section's **Image style** is set to **Photograph** | The image **fills** a 4:5 frame, cropped at its focal point. |
 
 You do not have to tell the theme which is which. It checks the file. A .jpg can never be a cut-out, because the format has no transparency. A .png that turns out to have a solid background is treated as framed automatically.
 
@@ -86,11 +86,11 @@ On the product page, a cut-out is enlarged to fill its space only while the file
 
 ## What happens with ordinary photographs
 
-Nothing breaks. A product photographed on a white, grey or lifestyle background is shown in a neat 4:5 frame that sits on the line, and the label hangs beneath it as usual.
+Nothing breaks. A product photographed on a white, grey or lifestyle background stands whole on the line at its own shape, so a landscape picture stands lower than a portrait one, and the label hangs beneath it as usual.
 
 What you lose is the standing effect. The Hero, the Collection mosaic, Numbers and the sign-off are designed around an object standing on the line; with a photograph they show a framed picture instead. If most of your catalogue is photographs:
 
-- In the Product rail and Tabbed collections, set **Image style** to **Framed** or **Photograph** so every card is treated the same way.
+- In the Product rail and Tabbed collections, **Cutout** and **Framed** show a photograph whole. Choose **Photograph** if you want every card the same 4:5 size, cropped.
 - Consider making cut-outs for a handful of key products only: the one in your Hero, the one in your sign-off, and your best sellers.
 - Keep the background of your photographs consistent. A mix of white and off-white backgrounds is more visible in a frame.
 

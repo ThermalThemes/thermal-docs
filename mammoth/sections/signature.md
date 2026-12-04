@@ -50,13 +50,13 @@ The Hero has three fixed blocks, and you can add up to four more blocks to it.
 
 ## Statement
 
-Two or three large lines on the accent colour. Use it once on a page to say what you make or stand for.
+Two or three large lines on the accent colour. Use it once on a page to say what you sell or stand for.
 
 - **Height**. **Small** (default) or **Large**.
 
 **Label row** (fixed block)
 
-- **Start label**. A short label above the statement, such as what you make or where.
+- **Start label**. A short label above the statement, such as what you sell, or where.
 - **End label**. Optional, at the far end of the same row.
 
 **Statement** (fixed block)
@@ -79,7 +79,7 @@ Products from one collection, each standing on the Shelf with its label.
   - **Lead**: the first product large, the next five on two shelves beside it.
   - **Drag**: one row of up to twelve that scrolls sideways.
   - **Grid**: eight products in rows, each row on its own shelf.
-- **Image style**. **Cutout**: a .png on a transparent background stands on the line; a .jpg is framed instead. **Framed**: the image in a 4:5 frame whose edge is the line. **Photograph**: the image fills the frame.
+- **Image style**. **Cutout**: a .png on a transparent background stands on the line; a .jpg is framed instead. **Framed**: the whole image at its own shape, its bottom edge on the line. **Photograph**: the image fills a 4:5 frame, cropped at its focal point.
 - **Link label**. The words of the link to the collection. Default "View all".
 - **Closing card image**. Optional. A cut-out of an object or a small group, shown on the closing card. Use one not already on the rail. 1000px tall or more is recommended.
 
@@ -127,7 +127,7 @@ Large figures, with a product standing beside them. Good for dimensions, tempera
 **Figure** (blocks you add)
 
 - **Value**. A number such as 1,280 or a short word. Four or five characters read best.
-- **Unit**. Optional, set small after the value, such as °C, mm or coats.
+- **Unit**. Optional, set small after the value, such as mm, kg or hours.
 - **Note**. A few words on what the figure measures.
 - **Meter fill**. **None**, or 10% to 100% in steps of ten. Meter arrangement only: how far the accent bar runs along the scale.
 
@@ -288,12 +288,11 @@ On a phone every arrangement is the photograph with the list under it.
 **Item** (blocks inside it, up to five)
 
 - **Product**. The item's first available variant is listed and added.
-- **Pin from left** and **Pin from top**. Numbers from 0 to 100: the pin's position as a percentage of the photograph. Leave empty to spread the pins evenly.
-- **Pin on the phone image**. Two numbers, from the left and from the top of the phone image, such as `40, 62`.
+- **Pin**. **Automatic** spreads the pins evenly. **Set by hand** shows **Horizontal position** and **Vertical position**, as a percentage from the left and top of the photograph; phones use the same place. **Set by hand, phones separately** adds two more sliders for the Phone image. **None** lists the product without a pin.
 
 **A set of its own for each product**: on a product page, a product can bring its own set, which replaces the items and the image there. See [Product data](../product-data/#product-sets).
 
-**Tip**: to find a pin position, estimate it first (50, 50 is the centre), then nudge the numbers while watching the preview.
+**Tip**: choose **Set by hand** and move the sliders while you watch the pin in the preview.
 
 ## Spec table
 
@@ -309,7 +308,7 @@ A table of facts about a product: materials, dimensions, care, origin.
 
 **Row** (blocks inside it)
 
-- **Name**, as in Material.
+- **Name**, as in Size.
 - **Value**. Keep it short: a measure, a material, a place.
 
 **Tip**: add a Spec table to the product template with **Source** set to **Product**. Each product then shows its own facts, and products without the metafield show your default rows or nothing. A sheet shows at most 24 rows.
