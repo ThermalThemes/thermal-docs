@@ -41,7 +41,7 @@ The first section on a page matters most for how fast the page feels.
 
 ## Animations
 
-**Theme settings > Headings, color and motion > Animations** turns off all movement, and stops videos from starting by themselves.
+**Theme settings > Heading proportions, accent and motion > Animations** turns off all movement, and stops videos from starting by themselves.
 
 ## Apps
 

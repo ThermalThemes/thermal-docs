@@ -78,9 +78,12 @@ On the product page, a cut-out is enlarged to fill its space only while the file
 | Close-up images | Each image | 1600 x 2000px |
 | Large text with image | Image | 1600 x 2000px |
 | Blog post highlight | Image | 1000 x 1250px |
-| Media with text, Media grid, Process steps, Spotlight | Image | 2400px wide |
-| Collection list | Image | 2000px wide |
-| Multi-column | Image | 1200px wide |
+| Media with text | Image | 1800 x 2250px |
+| Media grid | Each tile | 2000 x 2000px |
+| Process steps | Each step | 1600 x 900px |
+| Spotlight, and the Image block | Image | 2400 x 1600px |
+| Collection list | Each collection | 2000 x 2000px |
+| Multi-column | Each column | 1200 x 800px |
 | Promo tile (collection page) | Image | 2000 x 1250px |
 | Image in the menu (header) | Image | 720 x 480px |
 | Press and logos | Logo | 320 x 120px, .png with a transparent background or .svg |

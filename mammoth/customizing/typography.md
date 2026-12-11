@@ -1,6 +1,6 @@
 ---
 title: "Typography"
-description: "The three fonts in Mammoth, the Heading style setting, text size, and how to choose fonts that suit the theme."
+description: "The three fonts in Mammoth, the Heading proportions setting, text size, and how to choose fonts that suit the theme."
 ---
 
 # Typography
@@ -15,17 +15,17 @@ Mammoth uses three fonts, each with one job.
 
 All three are under **Theme settings > Typography** and use Shopify's font library, so they need no extra setup.
 
-## Heading style
+## Heading proportions
 
-**Theme settings > Headings, color and motion > Heading style** adjusts the size and spacing of large headings, and the size of the text that suits them. It does not change the fonts themselves, so set both together.
+**Theme settings > Heading proportions, accent and motion > Heading proportions** adjusts the size and spacing of large headings. It does not change the fonts themselves, so set both together.
 
-| Heading style | Choose a heading font that is | Example |
+| Heading proportions | Choose a heading font that is | Example |
 | --- | --- | --- |
-| **Serif** (default) | A serif at regular weight | Source Serif 4 for headings, Geist for body text (the Mammoth preset) |
-| **Bold sans serif** | A sans serif at bold weight | Geist bold for headings, Source Serif 4 for body text |
-| **Medium sans serif** | A sans serif at medium or semibold weight | Geist semibold for headings, Geist for body text |
+| **For serif fonts** (default) | A serif at regular weight | Source Serif 4 for headings, Geist for body text (the Mammoth preset) |
+| **For bold sans serif fonts** | A sans serif at bold weight | Geist bold for headings, Source Serif 4 for body text |
+| **For sans serif fonts** | A sans serif at medium or semibold weight | Geist semibold for headings, Geist for body text |
 
-If headings look too tight, too loose or too heavy after you change a font, try a different Heading style.
+If headings look too tight, too loose or too heavy after you change a font, try a different Heading proportions option.
 
 ## Text size
 

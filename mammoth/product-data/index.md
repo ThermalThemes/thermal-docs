@@ -16,6 +16,7 @@ It can also read a few optional product metafields. Each adds something specific
 | `custom.spec` | Single line text | A line of facts, such as material and size, under the product's name | No line |
 | `custom.spec_rows` | JSON | Facts for the Specifications and Product with details sections | Specifications shows no table for that product. Product with details shows no pins and no list |
 | `custom.badge` | Single line text | Your own badge on the product page | Only Sold out or Sale badges show, when they apply |
+| `custom.studio_note` | Rich text | A short note in large type, in the Large text section on the product page | That section is hidden for the product |
 | `custom.set_products`, `custom.set_image`, `custom.set_pins`, `custom.set_name`, `custom.set_note` | See [Product sets](#product-sets) | The product's own set in a Shop the set section on its page | The section shows the products chosen in the theme editor |
 | `custom.faq` | List of FAQ entries | The product's own questions in an FAQ section on its page | The section shows the questions written in the theme editor |
 | `reviews.rating` and `reviews.rating_count` | Rating and Integer | The average rating and review count on the product page | The Rating block is hidden |
@@ -81,6 +82,16 @@ One short badge of your own, such as New, Made to order or Limited. It is shown 
 
 **When empty**: only Sold out or Sale show, and only when they apply. With no badge at all, the block takes no space.
 
+## `custom.studio_note` {#custom-studio-note}
+
+- **Namespace and key**: `custom.studio_note`
+- **Type**: Rich text
+- **Example**: `Every base is signed and numbered in pencil under the foot.`
+
+A sentence or two about the product, shown large in the **Large text** section on its page. Each paragraph starts a new line. Mammoth's product page has this section with its **Text** left empty, which is what makes it show the note. Type something in **Text** and every product shows that instead.
+
+**When empty**: the section is hidden for that product.
+
 ## Product sets {#product-sets}
 
 A **Shop the set** section in the product template can show a different set for each product.
@@ -88,8 +99,8 @@ A **Shop the set** section in the product template can show a different set for 
 - `custom.set_products`: a list of products, in pin order, up to five. Include the product itself if it is in the photo. The section shows when at least two of them can be bought.
 - `custom.set_image`: a file, the photo of the whole set. Without one, the section's own image is used.
 - `custom.set_pins`: a list of single line text, one position for each product in the same order, such as `42, 58` (percent from the left and from the top). Write `off` for a product that should have no pin.
-- `custom.set_name`: single line text, the name of the set. It is the heading, or stands above the heading when you typed a **Heading** in the section.
-- `custom.set_note`: multi-line text, a sentence under the heading.
+- `custom.set_name`: single line text, the name of the set. It replaces the section's heading, and the line above it reads Shop the set.
+- `custom.set_note`: multi-line text, a sentence or two under the heading. It replaces the section's own text.
 
 **When empty**: the section shows the products chosen in the theme editor.
 

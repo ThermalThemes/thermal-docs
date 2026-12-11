@@ -62,9 +62,9 @@ The links show in the Footer with large closing section, in the Footer section's
 
 - **Show currency codes**. Off by default. When on, prices show the currency code, as in $48.00 USD. Useful if you sell in several currencies.
 
-## Headings, color and motion
+## Heading proportions, accent and motion
 
-- **Heading style**. **Serif** (default), **Bold sans serif** or **Medium sans serif**. Sets the size and spacing of large headings, and the size of the text that suits them. Choose fonts of the same kind under **Typography**.
+- **Heading proportions**. **For serif fonts** (default), **For bold sans serif fonts** or **For sans serif fonts**. Sets the size and spacing of large headings to suit the kind of heading font you use. It does not change the font: choose that under **Typography**.
 - **Accent color scheme**. Used for the large tile in Collection mosaic, for promo tiles without an image, and in the collection banner's **Product on the accent color** layout. Default: Scheme 7.
 - **Animations**. **On** (default) or **Off**. With Off, sections and products appear without movement, and the Announcement bar, Scrolling text and videos do not start by themselves. Visitors who ask their device for less motion never see animations.
 
@@ -75,7 +75,7 @@ See [Color schemes](./color) and [Typography](./typography).
 - **Line under products**. **Thin** (default) or **Thick**. The line every product stands on.
 - **Small text style**. **Accent font, capitals** (default), **Accent font** or **Body font**. Product names and prices, subheadings, menus and other small labels.
 - **Show vendor**. Off by default. Adds the vendor to the label under a product.
-- **Image style**. **Cut-outs on a line** (default), **Whole image** or **Cropped to 4:5**. How images are shown on product cards.
+- **Image style**. **Cut-outs on a line** (default), **Whole image** or **Cropped to 4:5**. How images are shown on product cards. If your products are photographed, such as clothing on people or products in rooms, choose **Cropped to 4:5**: every card then has the same frame, cropped at the image's focal point.
 - **Move the product between pages**. On by default. When a customer opens a product, its image moves to its place on the product page. Browsers that cannot do this load the page as usual. Hidden when **Animations** is Off.
 - **Show collection images in the menu**. On by default. On large screens, a third-level menu link to a collection shows that collection's image above its name.
 

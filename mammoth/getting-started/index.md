@@ -46,7 +46,7 @@ On the home page, click the **Hero** section. Its first setting, **Layout**, set
 
 - **Heading**: two or three short lines. The last line stands on the line with the product.
 - **Product**: choose a **Product**. Its first image is used. For the best result use a cut-out (a .png with a transparent background), 1280 x 1600px.
-- **Text beside the heading**: a short label, a line of text and a button.
+- **Text beside the heading**: a line above the text, the text itself, and a button.
 
 See [Hero](../sections/signature#hero) for every option.
 

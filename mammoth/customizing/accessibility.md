@@ -12,7 +12,7 @@ Mammoth is built so that every customer can browse and buy, whether they use a m
 - **Keyboard access.** Every menu, filter, swatch, tab, slider and button can be reached and used with the keyboard. The focus ring is clearly visible in every color scheme.
 - **Skip link.** The first Tab press on any page offers a link to skip to the main content.
 - **Drawers and overlays.** The cart drawer, search overlay, mobile menu and filter drawer hold keyboard focus while open, close with Escape, and return focus to the button that opened them.
-- **Reduced motion.** If a customer has asked their device to reduce motion, animations are turned off, the Announcement bar and Scrolling text stop moving, and videos wait for the customer to press Play. You can turn animations off for everyone under **Theme settings > Headings, color and motion > Animations**.
+- **Reduced motion.** If a customer has asked their device to reduce motion, animations are turned off, the Announcement bar and Scrolling text stop moving, and videos wait for the customer to press Play. You can turn animations off for everyone under **Theme settings > Heading proportions, accent and motion > Animations**.
 - **Moving content can be paused.** The Announcement bar and Scrolling text each have a Pause button when they move. Videos that play by themselves have one too.
 - **Color contrast.** The preset's colors meet a contrast ratio of 4.5:1 for text and 3:1 for lines and icons in every color scheme.
 - **Meaning does not rely on color alone.** Inventory status uses a shape as well as a line of text. Unavailable variants are marked for screen readers as well as visually.

@@ -17,7 +17,7 @@ Mammoth comes with one preset, also called **Mammoth**. A preset is a starting p
 | **Heading font** | Source Serif 4, regular |
 | **Body font** | Geist, regular |
 | **Accent font** | IBM Plex Mono, regular |
-| **Heading style** | Serif |
+| **Heading proportions** | For serif fonts |
 | **Text size** | Standard |
 | **Page width** | Spacious |
 | **Section spacing** | Generous |
@@ -36,7 +36,7 @@ You keep all your content when you change these. In **Theme settings**:
 
 1. Under **Colors**, change the color schemes. Each section uses the **Color scheme** you pick in that section.
 2. Under **Typography**, pick the **Heading font**, **Body font** and **Accent font**.
-3. Under **Headings, color and motion**, set **Heading style** to suit the kind of heading font you picked.
+3. Under **Heading proportions, accent and motion**, set **Heading proportions** to suit the kind of heading font you picked.
 4. Under **Layout**, set **Page width** and **Section spacing**.
 
 The accent color is part of every color scheme. To change it, see [Changing the accent color](../customizing/color#changing-the-accent-color).

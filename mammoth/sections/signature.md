@@ -34,12 +34,12 @@ The top of a page. A large heading of two or three lines, with a product standin
 - **Position of the products**. **Spread out** (default), **Left**, **Center** or **Right**. On large screens, with one or two products. Shown with the layout **Several products in a row**.
 - **Product**. Its name, price and add button are under it.
 - **Image**. Without one, the product's first image is used. 1280 x 1600px .png recommended, with a transparent background and little space around the product.
-- **Mobile image**. Optional. 800 x 1000px .png recommended. For a wide product, one turned toward the camera is easier to see.
+- **Mobile image**. Optional. 800 x 1000px .png recommended, with a transparent background. For a wide product, one turned toward the camera is easier to see.
 
 **Text beside the heading** (fixed block)
 
 - **Style**. **One line and a link** (default), **List of facts** or **Text and a button**. On phones, only the button shows.
-- **Label**. A short label.
+- **Line above the text**. A few words over the text.
 - **Text**. For **List of facts**, type one to a line, such as `Height: 12 in`.
 - **Button label** and **Button link**. Without a link, the button goes to all products.
 
@@ -70,7 +70,7 @@ Two or three large lines. Use it once on a page to say what you sell or stand fo
 
 **Text** (fixed block)
 
-- **Text**. Two or three short lines, each on its own row. The last line stands on the line at the bottom.
+- **Text**. Two or three short lines, each on its own row. The last line stands on the line at the bottom. On a product page, leave it empty to show each product's Studio note (`custom.studio_note`). A product without one shows no Large text section. See [Product data](../product-data/#custom-studio-note).
 
 ## Product showcase
 
@@ -111,7 +111,7 @@ Collections as tiles: one large tile in the accent color and up to four smaller 
 - **Product**. Optional. Its name and price are shown.
 - **Heading**. Without one, the collection's title is shown. One short word reads best.
 
-The large tile takes the **Accent color scheme** from **Theme settings > Headings, color and motion**.
+The large tile takes the **Accent color scheme** from **Theme settings > Heading proportions, accent and motion**.
 
 **Collection tile** (up to four)
 
@@ -258,8 +258,12 @@ Add **Heading**, **Text** and **Button** blocks for the words.
 
 Two images of the same thing, compared.
 
-- **Layout**. **Slide to compare** (default): one image over the other, with a handle that moves the edge between them. **Side by side**: the two images next to each other.
+- **Layout**.
+  - **Slide to compare** (default): one image over the other, with a handle that moves the edge between them.
+  - **Side by side**: the two images next to each other.
+  - **Day to dusk, on scroll**: the section holds still while the page scrolls. The background changes to the **Dusk colors** and the second image fades in over the first. Visitors who ask their device for less motion, or a store with **Animations** set to Off, see the two images side by side.
 - **Color scheme**. Default: Scheme 5.
+- **Dusk colors**. The color scheme the section ends on. Choose a darker scheme than **Color scheme**. Default: Scheme 3. Shown with **Day to dusk, on scroll**.
 
 Its fixed **Section header** block has an **Alignment** (**Left** or **Center**) and holds a Subheading and a Heading block.
 
@@ -312,12 +316,13 @@ On phones the list is always under the image.
 It holds the **Product** blocks. The first five products show. In each:
 
 - **Product**. Its first available variant is listed and added.
-- **Pin**. **Automatic** (default) spreads the pins evenly. **Place it yourself** shows **Horizontal position** (from the left) and **Vertical position** (from the top). **Place it yourself, phones separately** adds **Horizontal position on phones** and **Vertical position on phones**, for the mobile image. **No pin** lists the product without a pin.
+- **Pin**. **No pin** (default) lists the product without a pin, so choose one for each product in the photo. **Automatic** spreads the pins evenly across the image, in the order of the list. **Place it yourself** shows **Horizontal position** (from the left) and **Vertical position** (from the top). **Place it yourself, phones separately** adds **Horizontal position on phones** and **Vertical position on phones**, for the mobile image.
 
 **On a product page**
 
 - The page's own product is left out of the list. If fewer than two products that can be bought are left, the section does not show.
 - A product can have a set of its own, which replaces the products and the image there. See [Product data](../product-data/#product-sets).
+- When that set has a name, the name is the heading and the line above it reads Shop the set. The heading and text you typed in the section show only on products without a named set, so one product template never names another product's set.
 
 **Tip**: choose **Place it yourself** and move the sliders while you watch the pin in the preview.
 

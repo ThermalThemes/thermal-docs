@@ -46,7 +46,7 @@ Tiles that link to collections or to any page.
 **Collection** blocks:
 
 - **Collection**.
-- **Image**. Replaces the collection's own image. 2000px wide .jpg recommended.
+- **Image**. Replaces the collection's own image. 2000 x 2000px .jpg recommended.
 - **Heading**. Replaces the collection's title.
 - **Text**.
 - **Tile size**. **Standard** (default), **Wide**, **Tall** or **Feature**. Wide takes two columns, Tall two rows, and Feature two of each. For the grid, on tablets and larger screens.
@@ -121,7 +121,7 @@ Image and text tiles of different sizes.
 
 **Tile** blocks:
 
-- **Image**. 2400px wide .jpg recommended. Leave it empty for a tile with text only.
+- **Image**. 2000 x 2000px .jpg recommended. Leave it empty for a tile with text only.
 - **Heading**, **Text** and **Link**.
 - **Tile size**. **Standard** (default) fills one cell, **Wide** two side by side, **Tall** two stacked, **Feature** four. On phones a tile with text takes the full row.
 - **Color scheme**. Colors the tile when it has no image, and the band behind text over an image.
@@ -135,7 +135,7 @@ An image or video beside text.
 - **Media position**. **Left** (default) or **Right**.
 - **Image shape**. **Original**, **Square (1:1)**, **Portrait (4:5)** (default), **Landscape (3:2)** or **Wide (16:9)**.
 
-**Media** (fixed block): **Image** and **Video**. A video plays without sound and on a loop while it is on screen, with a pause button. The image, or the video's own cover when there is no image, shows until it plays, and for visitors who ask for reduced motion.
+**Media** (fixed block): **Image** (1800 x 2250px .jpg recommended) and **Video**. A video plays without sound and on a loop while it is on screen, with a pause button. The image, or the video's own cover when there is no image, shows until it plays, and for visitors who ask for reduced motion.
 
 ## Multi-column
 
@@ -145,7 +145,7 @@ Columns with an image or icon, a heading and text.
 - **Image shape**. **Original**, **Square (1:1)**, **Portrait (4:5)**, **Landscape (3:2)** (default) or **Wide (16:9)**.
 - **Mobile layout**. **Stack** (default) or **Two columns**.
 
-**Column** blocks: **Image** (1200px wide .jpg recommended), **Icon** (shown when there is no image), **Heading**, **Text** and **Link**. A link needs a heading.
+**Column** blocks: **Image** (1200 x 800px .jpg recommended), **Icon** (shown when there is no image), **Heading**, **Text** and **Link**. A link needs a heading.
 
 ## Newsletter
 
@@ -163,7 +163,7 @@ Numbered steps: how something is made, how ordering works.
 - **Mobile layout**. **Stack** (default) or **Two columns**.
 - **Alignment**. **Left** (default) or **Center**.
 
-**Step** blocks: **Image**, **Image shape** (default: **Wide (16:9)**), **Heading** and **Text**.
+**Step** blocks: **Image** (1600 x 900px .jpg recommended), **Image shape** (default: **Wide (16:9)**), **Heading** and **Text**.
 
 ## Product recommendations
 
@@ -190,7 +190,7 @@ A photo beside text: a maker, a place, a story.
 - **Media position**. **Left** (default) or **Right**.
 - **Column widths**. **Wider text** (default) or **Equal**.
 
-Its fixed **Image** block holds the photo.
+Its fixed **Image** block holds the photo (2400 x 1600px .jpg recommended).
 
 ## Other pages
 
@@ -227,7 +227,7 @@ The page that lists all your collections. Empty collections are left out.
 
 A standard page's title and content, in one column of text. It has no settings and uses the **Default color scheme** from theme settings. You can add app blocks and Custom Liquid blocks.
 
-Mammoth also comes with a **contact** template, which has a Contact form, and an **about** template, which has a photo and a Media grid. To use one, open the page in **Online Store > Pages** and choose it under **Theme template**.
+Mammoth also comes with a **contact** template, which has a Contact form and a Large text with image section, and an **about** template, which has Rich text, Large text with image, Media grid and Media with text sections. To use one, open the page in **Online Store > Pages** and choose it under **Theme template**.
 
 ### Page not found
 

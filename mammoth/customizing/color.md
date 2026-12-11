@@ -19,7 +19,7 @@ A few places take their scheme from theme settings instead:
 | --- | --- |
 | **Default color scheme** (under Colors) | The cart drawer, ordinary pages and other places without a color scheme of their own |
 | **Overlay color scheme** (under Colors) | Text over an image, the header while it is transparent, the menu on phones, and the image side of the password page |
-| **Accent color scheme** (under Headings, color and motion) | The large tile in Collection mosaic, promo tiles without an image, and the collection banner's **Product on the accent color** layout |
+| **Accent color scheme** (under Heading proportions, accent and motion) | The large tile in Collection mosaic, promo tiles without an image, and the collection banner's **Product on the accent color** layout |
 
 ## The seven schemes
 

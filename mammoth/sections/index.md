@@ -37,7 +37,7 @@ These are designed around the line products stand on. Full details: [Mammoth sec
 | [Tabbed collections](./signature#tabbed-collections) | Two to four collections, four products of each |
 | [Blog post highlight](./signature#blog-post-highlight) | One main blog post and a list of others |
 | [Image banner](./signature#image-banner) | A large image with text |
-| [Before and after](./signature#before-and-after) | Two images compared with a sliding handle |
+| [Before and after](./signature#before-and-after) | Two images compared with a sliding handle, side by side, or from day to dusk as the page scrolls |
 | [Video](./signature#video) | A video |
 | [Shop the set](./signature#shop-the-set) | One photo with a pin on each product in it |
 | [Specifications](./signature#specifications) | A table of facts about a product |

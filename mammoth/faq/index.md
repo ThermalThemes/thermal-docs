@@ -63,11 +63,11 @@ Mammoth uses Shopify's font library, chosen under **Theme settings > Typography*
 
 ### My headings look too heavy or too tight after changing the font.
 
-Change **Theme settings > Headings, color and motion > Heading style** to match the kind of font you chose: **Serif**, **Bold sans serif** or **Medium sans serif**.
+Change **Theme settings > Heading proportions, accent and motion > Heading proportions** to match the kind of heading font you chose: **For serif fonts**, **For bold sans serif fonts** or **For sans serif fonts**.
 
 ### How do I turn off the animations?
 
-Set **Theme settings > Headings, color and motion > Animations** to **Off**.
+Set **Theme settings > Heading proportions, accent and motion > Animations** to **Off**.
 
 ## Sections and layout
 

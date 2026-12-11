@@ -5,23 +5,26 @@ description: "The product page in Mammoth: the images, and every block you can a
 
 # Product page
 
-When you install Mammoth, the product page has these sections: **Product information**, [Specifications](./signature#specifications), [Shop the set](./signature#shop-the-set), [Testimonials](./signature#testimonials), [FAQ](./signature#faq) and [Product recommendations](./standard#product-recommendations). You can remove or reorder all but the first, and add others, such as [Product with details](./signature#product-with-details).
+When you install Mammoth, the product page has these sections: **Product information**, [Large text](./signature#large-text) (it shows each product's Studio note), [Specifications](./signature#specifications), [Shop the set](./signature#shop-the-set), [FAQ](./signature#faq) and [Product recommendations](./standard#product-recommendations). You can remove or reorder all but the first, and add others, such as [Product with details](./signature#product-with-details).
 
 The product page is one template for all products. What you type in a section here shows on every product. To show different facts, questions or sets for each product, use [product data](../product-data/).
 
 ## Product information
 
-The images at one side and a column of blocks at the other.
+The product's images and a column of blocks with its name, price and buy buttons.
 
+- **Layout**.
+  - **One line** (default): the product and its name stand on one line across the page. With the **Images** block's **Stacked** layout, the other images follow in a row. Description, Text, Collapsible row and Custom Liquid blocks stand beside the buying details.
+  - **Columns**: the images beside the buying details.
 - **Column widths**. **Equal** or **Wider media** (default).
-- **Color scheme**. Default: Scheme 1.
+- **Color scheme**. Default: Scheme 1. Mammoth's product page uses Scheme 3.
 
 ### Images
 
 **Images** is a fixed block: it cannot be removed or moved. It shows every image, video and 3D model you added to the product, with the chosen variant's image first. An image is never cropped. One with a transparent background stands on the line, as it does everywhere else in the theme.
 
-- **Layout**. **Carousel**: one image at a time. **Stacked**: the images under each other. On large screens; phones always swipe. A new block starts with Carousel; Mammoth's product page is set to Stacked.
-- **Show only the chosen variant's images**. Off by default, so every image shows. On hides the images that belong to other variants. Images that belong to no variant always show.
+- **Layout**. **Carousel**: one image at a time. **Stacked**: the images under each other, or with the **One line** layout, the first image beside the name and the rest in a row below. On large screens; phones always swipe. A new block starts with Carousel; Mammoth's product page is set to Stacked.
+- **Show only the chosen variant's images**. Off for a new block, so every image shows. On hides the images that belong to other variants. Images that belong to no variant always show. It is on in Mammoth's product page.
 - **Combine paired images**. Shows two images of a product in one place. See [Second view](#second-view).
 
 When a customer chooses a variant that has its own image, that image moves to the first place. **Enlarge** opens an image larger than it is on the page. Videos, YouTube and Vimeo videos and 3D models use Shopify's own players.
@@ -53,7 +56,7 @@ Add, remove and reorder these in the product column.
 | **Inventory status** | One line: In stock, Low stock, Available on backorder or Out of stock | **Low stock line**: **Off**, **5 or fewer** (default), **10 or fewer** or **20 or fewer**. Shows Low stock once this few are left. The number is not shown |
 | **Pickup availability** | Whether the variant can be picked up at your locations. Shows only when local pickup is set up | None |
 | **Complementary products** | Up to three products you chose as complementary products in the Search & Discovery app | None |
-| **Promises** | Two to four promises, such as delivery or returns | Holds **Promise** blocks: **Icon**, **Heading** and **Text** |
+| **Promises** | Up to four promises, such as delivery or returns | Holds **Promise** blocks: **Icon** (**None** by default), **Heading** and **Text** |
 | **Description** | The product description | **Show as a collapsible row**: off by default. Closes a long description into a row that opens |
 | **Text** | Any text you write, the same on every product | **Text** |
 | **Collapsible row** | A heading that opens to show text: materials, care, shipping, returns | **Heading** and **Text** |
